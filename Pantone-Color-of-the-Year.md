@@ -72,7 +72,6 @@ A Collection of 54 Colors Calculated for Use in Print and Digital Design
 ```
 
 # Notes
-### Pantone Color of the Year
 - They might look over-saturated and garish on large objects, but can pop nicely on small objects and details.
 - I use **Sand Dollar**, **2020 Bleached Coral**, and **2043 Dead Coral** a lot.
 - [**The Ugliest Color in the World**](https://www.huffpost.com/entry/ugliest-color-pantone_n_57570df6e4b0ca5c7b504538) is nice for for dirt, cracks, or crevices.
