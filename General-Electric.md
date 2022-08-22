@@ -1,7 +1,4 @@
-- 11 Colors
-- Calculated for best use on home appliances
-- **Avacado** greens and **Harvest** yellows are as close to 60s and 70s era-correct as I've yet found
-- Sourced from [**General Electric Paint Cross-Reference** (paintref.com)](https://paintref.com/cgi-bin/colorcodedisplay.cgi?model=General%20Electric)
+A Collection of 11 Colors Calculated for Best Use on Home Appliances
 
 # Swatches
 
@@ -18,3 +15,7 @@
 - Harvest Light
 - Harvest Dark
 ```
+
+# Notes
+- **Avacado** greens and **Harvest** yellows are as close to 60s and 70s era-correct as I've yet found
+- Sourced from [**General Electric Paint Cross-Reference** (paintref.com)](https://paintref.com/cgi-bin/colorcodedisplay.cgi?model=General%20Electric)
