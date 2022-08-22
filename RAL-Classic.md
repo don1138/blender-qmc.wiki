@@ -246,4 +246,4 @@ A Collection of 218 Colors Calculated for Use As Varnish, Powder Coating, and Pl
 
 # Notes
 - They look, like, *really* good in high-contrast Filmic renders.
-- **RAL Classic** is sourced from the [**List of RAL colors**](https://en.wikipedia.org/wiki/List_of_RAL_colors#RAL_Classic) page on Wikipedia.
+- Sourced from the [**List of RAL colors**](https://en.wikipedia.org/wiki/List_of_RAL_colors#RAL_Classic) page on Wikipedia.
