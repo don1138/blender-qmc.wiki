@@ -56,6 +56,6 @@ A Collection of 36 Colors Calculated for Best Use on Interior Walls
 ```
 
 # Notes
-- Sourced from a scan of a vintage magazine cover found online
+- Sourced from a scan of a vintage magazine cover found online:
 
 ![HG71 Source](https://github.com/don1138/blender-qmc/blob/main/imx/source-hg71.jpg)
