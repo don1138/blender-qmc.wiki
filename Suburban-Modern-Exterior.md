@@ -51,5 +51,5 @@ A Collection of 27 Colors Calculated for Best Use on Building Exteriors
 ```
 
 # Notes
-- Each of the nine sets provides a **Body**, **Trim**, and **Accent** color.
+- Each of the nine sets provides a **Body**, **Trim**, and **Accent** color, listed in that order.
 - Sourced from [**Exterior Color Schemes** (sherwin-williams.com)](https://www.sherwin-williams.com/homeowners/color/find-and-explore-colors/paint-colors-by-collection/exterior-color-schemes/suburban-modern).
