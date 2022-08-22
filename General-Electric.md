@@ -8,7 +8,7 @@
 ![Blender QMC GE](https://github.com/don1138/blender-qmc/blob/main/imx/blender-qmc-ge.jpg)
 ```
 - Avacado
-- Awacado Light
+- Avacado Light
 - Avacado Dark
 - Coppertone A
 - Dark Coppertone A
