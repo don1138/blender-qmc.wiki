@@ -9,11 +9,12 @@ A Collection of 11 Colors Calculated for Best Use on Home Appliances
 - Avacado Dark
 - Coppertone A
 - Dark Coppertone A
-- Coppertone B
-- Dark Coppertone B
+
 - Harvest Gold
 - Harvest Light
 - Harvest Dark
+- Coppertone B
+- Dark Coppertone B
 ```
 
 # Notes
