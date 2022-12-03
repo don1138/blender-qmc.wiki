@@ -34,6 +34,7 @@ A Collection of 54 Colors Calculated for Use in Print and Digital Design
   - Ultimate Gray
   - Illuminating
   - Very Peri
+  - Viva Magenta
 
 - SS2022 London
   - Cascade
