@@ -5,49 +5,49 @@ A Collection of 27 Colors Calculated for Best Use on Building Exteriors
 ![Blender QMC SME](https://github.com/don1138/blender-qmc/blob/main/imx/blender-qmc-sme.jpg)
 ```
 Set A
-  A1 - Birdseye Maple
-  A2 - Cocoon
-  A3 - Olde World Gold
+  Row 1-1 - Birdseye Maple
+  Row 1-2 - Cocoon
+  Row 1-3 - Olde World Gold
 
 Set B
-  A4 - Wool Skein
-  A5 - Artisan Tan
-  A6 - Status Bronze
+  Row 1-4 - Wool Skein
+  Row 1-5 - Artisan Tan
+  Row 1-6 - Status Bronze
 
 Set C
-  A7 - Tatami Tan
-  A8 - Colony Buff
-  A9 - Homburg Gray
+  Row 1-7 - Tatami Tan
+  Row 1-8 - Colony Buff
+  Row 1-9 - Homburg Gray
 
 Set D
-  B1 - Muslin
-  B2 - Straw Harvest
-  B3 - Rural Green
+  Row 2-1 - Muslin
+  Row 2-2 - Straw Harvest
+  Row 2-3 - Rural Green
 
 Set E
-  B4 - Extra White
-  B5 - Rushing River
-  B6 - Spiced Cider
+  Row 2-4 - Extra White
+  Row 2-5 - Rushing River
+  Row 2-6 - Spiced Cider
 
 Set F
-  B7 - Retreat
-  B8 - Netsuke
-  B9 - Edgy Gold
+  Row 2-7 - Retreat
+  Row 2-8 - Netsuke
+  Row 2-9 - Edgy Gold
 
 Set G
-  C1 - Jogging Path
-  C2 - Intellectual Gray
-  C3 - Thunder Gray
+  Row 3-1 - Jogging Path
+  Row 3-2 - Intellectual Gray
+  Row 3-3 - Thunder Gray
 
 Set H
-  C4 - Anjou Pear
-  C5 - Jersey Cream
-  C6 - warm Stone
+  Row 3-4 - Anjou Pear
+  Row 3-5 - Jersey Cream
+  Row 3-6 - warm Stone
 
 Set J
-  C7 - Cork Wedge
-  C8 - Smokehouse
-  C9 - Rustic Red
+  Row 3-7 - Cork Wedge
+  Row 3-8 - Smokehouse
+  Row 3-9 - Rustic Red
 ```
 
 # Notes
