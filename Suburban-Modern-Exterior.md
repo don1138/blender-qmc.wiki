@@ -42,7 +42,7 @@ Set G
 Set H
   Row 3-4 - Anjou Pear
   Row 3-5 - Jersey Cream
-  Row 3-6 - warm Stone
+  Row 3-6 - Warm Stone
 
 Set J
   Row 3-7 - Cork Wedge
