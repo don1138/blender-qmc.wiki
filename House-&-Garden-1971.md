@@ -21,7 +21,7 @@ Greens
   Row 2-4 - Lettuce
   Row 2-5 - Celery
 
-- Blues
+Blues
   Row 2-6 - Midnight Blue
   Row 2-7 - Ultramarine Blue
   Row 2-8 - Space Blue
@@ -29,7 +29,7 @@ Greens
   Row 3-2 - Blue Sky
   Row 3-3 - Aquamarine Blue
 
-- Oranges
+Oranges
   Row 3-4 - Bittersweet
   Row 3-5 - Tangerine
   Row 3-6 - Pompeiian Red
@@ -37,18 +37,18 @@ Greens
   Row 3-8 - Creamy Apricot
   Row 4-1 - Velvet Brown
 
-- Reds
+Reds
   Row 4-2 - Flag Red
   Row 4-3 - Pink Coral
   Row 4-4 - Pink Pink
   Row 4-5 - Azalea
 
-- Purples
+Purples
   Row 4-6 - Beach Plum
   Row 4-7 - African Violet
   Row 4-8 - Lavender
 
-- Grays
+Grays
   Row 5-1 - Oyster White
   Row 5-2 - Mercury
   Row 5-3 - Mushroom
