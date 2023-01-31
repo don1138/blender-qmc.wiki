@@ -47,5 +47,5 @@ Soft and Earthy Brown
 ```
 
 # Notes
-The blues, greens, reds, and browns are great starters for terrain colors.
-Sourced from [**7 Paint Colors That Nail the Midcentury Modern Look** (dwell.com)](https://www.dwell.com/article/best-midcentury-modern-paint-colors-111e82a1).
+- The blues, greens, reds, and browns are great starters for terrain colors.
+- Sourced from [**7 Paint Colors That Nail the Midcentury Modern Look** (dwell.com)](https://www.dwell.com/article/best-midcentury-modern-paint-colors-111e82a1).
