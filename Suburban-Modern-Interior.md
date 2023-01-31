@@ -13,6 +13,7 @@ A Collection of 21 Colors Calculated for Best Use on Interior Walls
 - Harvest Gold
 - New Colonial Yellow
 - Sycamore Tan
+
 - Peace Yellow
 - Sunbeam Yellow
 - Chartreuse
@@ -22,6 +23,7 @@ A Collection of 21 Colors Calculated for Best Use on Interior Walls
 - Holiday Turquoise
 - Powder Blu
 - Radiant Lilac
+
 - Chelsea Gray
 - Westchester Gray
 - Classic French Gray
