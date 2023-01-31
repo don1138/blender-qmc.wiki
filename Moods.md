@@ -36,5 +36,5 @@ Moody
 ```
 
 # Notes
-IMO, these colors also work well as `World` colors.
-Sourced from [**Paint Colors For Every Mood** (domino.com)](https://www.domino.com/content/paint-colors-for-every-mood).
+- IMO, these colors also work well as `World` colors.
+- Sourced from [**Paint Colors For Every Mood** (domino.com)](https://www.domino.com/content/paint-colors-for-every-mood).
