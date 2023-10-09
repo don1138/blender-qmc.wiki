@@ -2,7 +2,7 @@ A Collection of 36 Colors Calculated for Best Use on Interior Walls
 
 # Swatches
 
-![Blender QMC HG71](https://github.com/don1138/blender-qmc/blob/main/imx/blender-qmc-hg71.jpg)
+![Blender QMC HG71](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-hg71.jpg)
 ```
 Yellows
   Row 1-1 - Pineapple
@@ -58,4 +58,4 @@ Grays
 # Notes
 - Sourced from a scan of a vintage magazine cover found online:
 
-![HG71 Source](https://github.com/don1138/blender-qmc/blob/main/imx/source-hg71.jpg)
+![HG71 Source](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/source-hg71.jpg)

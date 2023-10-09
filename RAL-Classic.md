@@ -2,7 +2,7 @@ A Collection of 218 Colors Calculated for Use As Varnish, Powder Coating, and Pl
 
 # Swatches
 
-![Blender QMC RAL Classic](https://github.com/don1138/blender-qmc/blob/main/imx/blender-qmc-ral.jpg)
+![Blender QMC RAL Classic](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-ral.jpg)
 
 [**View the full set of swatches on Wikipedia**](https://en.wikipedia.org/wiki/List_of_RAL_colors#RAL_Classic)
 

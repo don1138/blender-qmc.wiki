@@ -1,6 +1,6 @@
 A Collection of 29 Colors Calculated for Best Use on Interior Walls
 
-![Blender QMC MMC](https://github.com/don1138/blender-qmc/blob/main/imx/blender-qmc-mcm.jpg)
+![Blender QMC MMC](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-mcm.jpg)
 ```
 Golden Yellow
   Row 1-1 - Miami Parasol

@@ -2,7 +2,7 @@ A Collection of 27 Colors Calculated for Best Use on Building Exteriors
 
 # Swatches
 
-![Blender QMC SME](https://github.com/don1138/blender-qmc/blob/main/imx/blender-qmc-sme.jpg)
+![Blender QMC SME](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-sme.jpg)
 ```
 Set A
   Row 1-1 - Birdseye Maple

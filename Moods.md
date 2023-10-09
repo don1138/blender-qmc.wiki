@@ -2,7 +2,7 @@ A Collection of 20 Colors Calculated for Best Use on Interior Walls
 
 # Swatches
 
-![Blender QMC Moods](https://github.com/don1138/blender-qmc/blob/main/imx/blender-qmc-moods.jpg)
+![Blender QMC Moods](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-moods.jpg)
 ```
 Relaxed
   Row 1-1 - Blue 02

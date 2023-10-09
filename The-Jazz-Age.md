@@ -2,7 +2,7 @@ A Collection of 8 Colors Calculated for Best Use on Interior Walls
 
 # Swatches
 
-![Blender QMC JA](https://github.com/don1138/blender-qmc/blob/main/imx/blender-qmc-ja.jpg)
+![Blender QMC JA](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-ja.jpg)
 ```
 - Salon Rose
 - Chinese Red

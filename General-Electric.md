@@ -2,7 +2,7 @@ A Collection of 11 Colors Calculated for Best Use on Home Appliances
 
 # Swatches
 
-![Blender QMC GE](https://github.com/don1138/blender-qmc/blob/main/imx/blender-qmc-ge.jpg)
+![Blender QMC GE](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-ge.jpg)
 ```
 - Avacado
 - Avacado Light

@@ -2,7 +2,7 @@ A Collection of 21 Colors Calculated for Best Use on Interior Walls
 
 # Swatches
 
-![Blender QMC SMI](https://github.com/don1138/blender-qmc/blob/main/imx/blender-qmc-smi.jpg)
+![Blender QMC SMI](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-smi.jpg)
 ```
 Row 1-1 - Pink Flamingo
 Row 1-2 - Apple Blossom

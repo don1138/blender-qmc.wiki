@@ -2,7 +2,7 @@ A Collection of 54 Colors Calculated for Use in Print and Digital Design
 
 # Swatches
 
-![Blender QMC PCOY](https://github.com/don1138/blender-qmc/blob/main/imx/blender-qmc-pcoy.jpg)
+![Blender QMC PCOY](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-pcoy.jpg)
 ```
 2000-09
   Row 1-1 - Cerulean Blue
