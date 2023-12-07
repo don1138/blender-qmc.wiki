@@ -35,6 +35,7 @@ A Collection of 54 Colors Calculated for Use in Print and Digital Design
   Row 3-8 - Illuminating
   Row 4-1 - Very Peri
           - Viva Magenta
+          - Peach Fuzz
 
 SS2022 London
   Row 4-2 - Cascade
