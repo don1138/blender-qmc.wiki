@@ -761,4 +761,4 @@ A Collection of 692 Colors Calculated for Best Use on Military Equipment
 # Notes
 - "Federal Standard 595 is the color description and communication system developed in 1956 by the United States government. Its origins reach back to World War II when a problem of providing exact color specifications to military equipment subcontractors in different parts of the world became a matter of urgency." - [Wikipedia](https://en.wikipedia.org/wiki/Federal_Standard_595)
 - Sourced from [Aerospace Material Specification AMS Standard 595A Range Colour Chart](https://www.e-paint.co.uk/ams-standard-595-colour-chart.asp).
-- Added in version 1.3.0
+- Added in version 1.2.6
