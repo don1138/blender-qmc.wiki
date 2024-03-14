@@ -1,4 +1,4 @@
-A Collection of 142 Colors for Use on Luxury Cars
+A Collection of 142 Colors for Best Use on Luxury Automobiles
 
 # Audi
 
