@@ -1,10 +1,10 @@
 A Collection of 142 Colors for Best Use on Luxury Automobiles
 
-# Audi
+# Audi (1 color)
 
 - Nardo Grey
 
-# Ferrari
+# Ferrari (25 colors)
 
 - Argento Nurburgring
 - Bianco Avorio
@@ -32,7 +32,7 @@ A Collection of 142 Colors for Best Use on Luxury Automobiles
 - Rosso Scuderia
 - Verde British
 
-# Lamborghini
+# Lamborghini (63 colors)
 
 - Arancia Atlas
 - Arancio Argos
@@ -98,7 +98,7 @@ A Collection of 142 Colors for Best Use on Luxury Automobiles
 - Viola Aletheia
 - Viola Pasifae
 
-# McLaren
+# McLaren (19 colors)
 
 - Aurora Blue
 - Cobalt Violet
@@ -120,7 +120,7 @@ A Collection of 142 Colors for Best Use on Luxury Automobiles
 - Volcano Orange
 - Volcano Red
 
-# Porsche
+# Porsche (34 colors)
 
 - Acid Green
 - Agate Grey Metallic
