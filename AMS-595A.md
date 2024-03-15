@@ -198,10 +198,7 @@
 - AMS17925 - Untinted White
 - AMS17930 - RCAF Snowbird White I-1310
 
-```
-
 ## SemiGloss
-```
 
 ### SemiGloss Brown
 
@@ -473,10 +470,7 @@
 - AMS28913 - Fluorescent Red
 - AMS28915 - Fluorescent Orange
 
-```
-
 ## Matte
-```
 
 ### Matte Brown
 
