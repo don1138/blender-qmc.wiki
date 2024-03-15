@@ -6,7 +6,7 @@
 
 ![Blender QMC RAL Classic](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-ral.jpg)
 
-[**View the full set of swatches on Wikipedia**](https://en.wikipedia.org/wiki/List_of_RAL_colors#RAL_Classic)
+View the full set of swatches on [**Wikipedia**](https://en.wikipedia.org/wiki/List_of_RAL_colors#RAL_Classic)
 
 ## RAL Classic Yellow
 - 1000 Green Beige

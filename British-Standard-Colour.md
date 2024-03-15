@@ -4,6 +4,8 @@
 
 # Swatches
 
+View the full set of swatches on [**British Standard Colour**](https://www.britishstandardcolour.com)
+
 ## British Standard 2660:1964 (96 colors)
 
 BS 2660 is an old colour standard for building and decorating, now largely superseded by BS 4800 (and 5252).
