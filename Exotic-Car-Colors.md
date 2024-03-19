@@ -106,6 +106,7 @@ View the full set of swatches on [exoticcarcolors.com](https://exoticcarcolors.c
 
 ## McLaren (19 colors)
 
+- Argon
 - Aurora Blue
 - Cobalt Violet
 - Curacao Blue
@@ -114,9 +115,8 @@ View the full set of swatches on [exoticcarcolors.com](https://exoticcarcolors.c
 - Lantana Purple
 - Lime Green
 - Mantis Green
-- Argon
-- Orange
 - Mercury Red
+- Orange
 - Pearl White
 - Racing Green
 - Sapphire Black
@@ -138,7 +138,7 @@ View the full set of swatches on [exoticcarcolors.com](https://exoticcarcolors.c
 - Carmine Red
 - Chalk
 - Dolomite Silver Metallic
-- Emerald Green Metalli
+- Emerald Green Metallic
 - Gentian Blue Metallic
 - Graphite Grey
 - Graphite Metallic
