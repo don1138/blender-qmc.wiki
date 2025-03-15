@@ -4,7 +4,7 @@
 
 # Swatches
 
-<!-- ![Blender QMC JA](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-ja.jpg) -->
+![Blender QMC JA](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-bclr.jpg)
 
 - **WHITE**
   - [Chantilly Lace](https://www.benjaminmoore.com/en-us/paint-colors/color/oc-65/chantilly-lace)
