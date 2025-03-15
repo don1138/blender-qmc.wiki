@@ -23,7 +23,7 @@
 - Honeysuckle
 - Tangerine
 - Emerald
-- Radiant Orchio
+- Radiant Orchid
 - Marsala
 - Rose Quartz
 - Serenity
@@ -38,6 +38,7 @@
 - Very Peri
 - Viva Magenta
 - Peach Fuzz
+- Mocha Mousse
 
 ## SS2022 London
 - Cascade
