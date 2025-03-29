@@ -227,7 +227,7 @@ BS 2660 is an old colour standard for building and decorating, now largely super
 - 9094 Flake Grey
 - 9095 Minerva Grey
 - 9096 Shire Grey
-- 9097 Dark Amiralty Grey
+- 9097 Dark Admiralty Grey
 - 9098 Blue Grey
 - 9100 Graphite
 - 9101 Charcoal
