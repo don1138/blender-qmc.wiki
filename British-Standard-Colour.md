@@ -6,107 +6,6 @@
 
 View the full set of swatches on [**British Standard Colour**](https://www.britishstandardcolour.com)
 
-## British Standard 2660:1964 (96 colors)
-
-BS 2660 is an old colour standard for building and decorating, now largely superseded by BS 4800 (and 5252).
-
-- 0001 Canary
-- 0002 Oxlip
-- 0003 Golden Yellow
-- 0004 Marigold
-- 0005 Poppy Red
-- 0006 Post Office Red
-- 0008 Chartreuse
-- 0009 Parakeet
-- 0010 Paris / Vir. Green
-- 0011 Baltic Blue
-- 0012 Pacific Blue
-- 0013 Anchusa
-- 0014 Nightshade
-- 1015 Zephyr
-- 1016 Pink Haze
-- 1017 Rose Gray
-- 1018 Mecca Red
-- 1019 Royal Maroon
-- 1020 Daybreak
-- 1021 Orchis
-- 1022 Reef Red
-- 1023 Tawney Red
-- 1024 Chestnut
-- 1025 Crimson / Cherry
-- 2026 Mellow Buff
-- 2027 Cygnet
-- 2028 Fallow
-- 2029 Copra
-- 2030 Pink Beige
-- 2031 Aurora
-- 2032 Cocoa
-- 3033 Magnolia
-- 3034 Vanilla
-- 3036 Cobweb
-- 3037 Buffalo
-- 3038 Congo Brown
-- 3039 Chocolate
-- 3040 Manilla / Pale Ivory
-- 3041 Maple
-- 3042 Rich Cream
-- 3043 Light Stone
-- 3044 Golden Brown
-- 3045 Middle Brown
-- 4046 Off White
-- 4047 Silver Gleam
-- 4048 Stone Grey
-- 4049 Eddystone
-- 4050 Olive
-- 4051 Montella
-- 4052 Buttermilk
-- 4053 Jonquil
-- 4054 Mimosa Yellow
-- 4055 Jasmine Yellow
-- 4056 Mustard
-- 4057 Brass
-- 5058 Gossamer
-- 5059 Sky
-- 5050 Quarry Grey
-- 5061 Pine Green
-- 5062 Yaffie Green
-- 5063 Moss Green
-- 5064 Bredon Green
-- 5065 Clover Leaf
-- 5066 Grotto
-- 5067 Atlantic Green
-- 6068 Marble Green
-- 6069 Glacier
-- 6070 Pastel Green
-- 6071 Eau De Nil
-- 6073 Bottle Green
-- 6074 Mid Brunswick Green
-- 7075 Horizon Blue
-- 7076 Court Grey
-- 7077 Shadow Blue
-- 7078 Light Grey
-- 7080 Turquoise Blue
-- 7081 Narvik
-- 7082 Porcelain Blue
-- 7083 Ribbon Blue
-- 7084 Fiesta Blue
-- 7085 Marine Blue
-- 7086 Midnight Blue
-- 7087 Steel Blue
-- 7088 Wedgewood Blue
-- 7089 Castle Grey
-- 8090 Shell Pink / Columbine
-- 8091 Cyclamen
-- 8092 Regal Red
-- 9093 Silver
-- 9094 Flake Grey
-- 9095 Minerva Grey
-- 9096 Shire Grey
-- 9097 Dark Amiralty Grey
-- 9098 Blue Grey
-- 9100 Graphite
-- 9101 Charcoal
-
 ## British Standard 381C:1930 (119 colors)
 
 The British Standard BS 381C specifies colours used in identification, coding and other special purposes. This is a key reference for specifying a particular paint colour to use in the refurbishment of buildings – especially at Local Authority level or for major works, such as office blocks, airports, schools and hospitals.
@@ -212,10 +111,10 @@ The British Standard BS 381C specifies colours used in identification, coding an
 - 630 French Grey
 - 631 Light Grey
 - 632 Dark Admiralty Grey
-- 633 Raf Blue Grey
+- 633 RAF Blue Grey
 - 634 Slate
 - 635 Lead
-- 636 Pru Blue
+- 636 PRU Blue
 - 637 Medium Sea Grey
 - 638 Dark Sea Grey
 - 639 Light Slate Grey
@@ -231,6 +130,107 @@ The British Standard BS 381C specifies colours used in identification, coding an
 - 796 Dark Violet
 - 797 Light Violet
 
+
+## British Standard 2660:1964 (96 colors)
+
+BS 2660 is an old colour standard for building and decorating, now largely superseded by BS 4800 (and 5252).
+
+- 0001 Canary
+- 0002 Oxlip
+- 0003 Golden Yellow
+- 0004 Marigold
+- 0005 Poppy Red
+- 0006 Post Office Red
+- 0008 Chartreuse
+- 0009 Parakeet
+- 0010 Paris / Vir. Green
+- 0011 Baltic Blue
+- 0012 Pacific Blue
+- 0013 Anchusa
+- 0014 Nightshade
+- 1015 Zephyr
+- 1016 Pink Haze
+- 1017 Rose Gray
+- 1018 Mecca Red
+- 1019 Royal Maroon
+- 1020 Daybreak
+- 1021 Orchis
+- 1022 Reef Red
+- 1023 Tawney Red
+- 1024 Chestnut
+- 1025 Crimson / Cherry
+- 2026 Mellow Buff
+- 2027 Cygnet
+- 2028 Fallow
+- 2029 Copra
+- 2030 Pink Beige
+- 2031 Aurora
+- 2032 Cocoa
+- 3033 Magnolia
+- 3034 Vanilla
+- 3036 Cobweb
+- 3037 Buffalo
+- 3038 Congo Brown
+- 3039 Chocolate
+- 3040 Manilla / Pale Ivory
+- 3041 Maple
+- 3042 Rich Cream
+- 3043 Light Stone
+- 3044 Golden Brown
+- 3045 Middle Brown
+- 4046 Off White
+- 4047 Silver Gleam
+- 4048 Stone Grey
+- 4049 Eddystone
+- 4050 Olive
+- 4051 Montella
+- 4052 Buttermilk
+- 4053 Jonquil
+- 4054 Mimosa Yellow
+- 4055 Jasmine Yellow
+- 4056 Mustard
+- 4057 Brass
+- 5058 Gossamer
+- 5059 Sky
+- 5050 Quarry Grey
+- 5061 Pine Green
+- 5062 Yaffie Green
+- 5063 Moss Green
+- 5064 Bredon Green
+- 5065 Clover Leaf
+- 5066 Grotto
+- 5067 Atlantic Green
+- 6068 Marble Green
+- 6069 Glacier
+- 6070 Pastel Green
+- 6071 Eau De Nil
+- 6073 Bottle Green
+- 6074 Mid Brunswick Green
+- 7075 Horizon Blue
+- 7076 Court Grey
+- 7077 Shadow Blue
+- 7078 Light Grey
+- 7080 Turquoise Blue
+- 7081 Narvik
+- 7082 Porcelain Blue
+- 7083 Ribbon Blue
+- 7084 Fiesta Blue
+- 7085 Marine Blue
+- 7086 Midnight Blue
+- 7087 Steel Blue
+- 7088 Wedgewood Blue
+- 7089 Castle Grey
+- 8090 Shell Pink / Columbine
+- 8091 Cyclamen
+- 8092 Regal Red
+- 9093 Silver
+- 9094 Flake Grey
+- 9095 Minerva Grey
+- 9096 Shire Grey
+- 9097 Dark Amiralty Grey
+- 9098 Blue Grey
+- 9100 Graphite
+- 9101 Charcoal
 
 ## British Standard 5252:1976 (238 colors)
 
