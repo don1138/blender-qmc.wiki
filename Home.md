@@ -1,5 +1,5 @@
 <h1>Blender QMC (Quick Material Colors)</h1>
 
-**A Collection of 1,925+ Colors for Use on Buildings, Decorations, Interior Walls, Automobiles, Military Equipment, Appliances, and More.**
+**A Collection of 1,991+ Colors for Use on Buildings, Decorations, Interior Walls, Automobiles, Military Equipment, Appliances, and More.**
 
 ![Blender QMC](https://github.com/don1138/blender-qmc/blob/main/imx/blender-qmc.png)
