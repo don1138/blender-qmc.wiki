@@ -7,73 +7,73 @@
 ![Blender QMC PCOY](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-pcoy.jpg)
 
 ## 2000-09
-- Cerulean Blue
-- Fuschia Rose
-- True Red
-- Aqua Sky
-- Tigerlily
-- Blue Turquoise
-- Sand Dollar
-- Chili Pepper
-- Blue Iris
-- Mimosa
+- **Cerulean Blue**
+- **Fuschia Rose**
+- **True Red**
+- **Aqua Sky**
+- **Tigerlily**
+- **Blue Turquoise**
+- **Sand Dollar**
+- **Chili Pepper**
+- **Blue Iris**
+- **Mimosa**
 
 ## 2010-19
-- Turquoise
-- Honeysuckle
-- Tangerine
-- Emerald
-- Radiant Orchid
-- Marsala
-- Rose Quartz
-- Serenity
-- Greenery
-- Ultra Violet
-- Living Coral
+- **Turquoise**
+- **Honeysuckle**
+- **Tangerine**
+- **Emerald**
+- **Radiant Orchid**
+- **Marsala**
+- **Rose Quartz**
+- **Serenity**
+- **Greenery**
+- **Ultra Violet**
+- **Living Coral**
 
 ## 2020-29
-- Classic Blue
-- Ultimate Gray
-- Illuminating
-- Very Peri
-- Viva Magenta
-- Peach Fuzz
-- Mocha Mousse
+- **Classic Blue**
+- **Ultimate Gray**
+- **Illuminating**
+- **Very Peri**
+- **Viva Magenta**
+- **Peach Fuzz**
+- **Mocha Mousse**
 
 ## SS2022 London
-- Cascade
-- Coral Rose
-- Super Sonic
-- Popcorn
-- Potpourri
-- Bubblegum
-- Sudan Brown
-- Fragile Sprou
-- Orchid Bloom
-- Coffee Quartz
+- **Cascade**
+- **Coral Rose**
+- **Super Sonic**
+- **Popcorn**
+- **Potpourri**
+- **Bubblegum**
+- **Sudan Brown**
+- **Fragile Sprou**
+- **Orchid Bloom**
+- **Coffee Quartz**
 
 ## SS2022 New York
-- Spun Sugar
-- Gossamer Pink
-- Innuendo
-- Skydiver
-- Daffodil
-- Glacier Lake
-- Harbor Blue
-- Coca Mocha
-- Dahlia
-- Poinciana
+- **Spun Sugar**
+- **Gossamer Pink**
+- **Innuendo**
+- **Skydiver**
+- **Daffodil**
+- **Glacier Lake**
+- **Harbor Blue**
+- **Coca Mocha**
+- **Dahlia**
+- **Poinciana**
 
 ## Extras & Apocrypha
-- 2020 Bleached Coral
-- 2043 Dead Coral
-- Prince
-- Team Coco Orange
-- United Way Unignorable
-- A Nice Green
-- Ugliest Color in the World
-- Freedom Blue
-- Energizing Yellow
+- **2020 Bleached Coral**
+- **2043 Dead Coral**
+- **Prince**
+- **Team Coco Orange**
+- **United Way Unignorable**
+- **A Nice Green**
+- **Ugliest Color in the World**
+- **Freedom Blue**
+- **Energizing Yellow**
 
 ---
 
