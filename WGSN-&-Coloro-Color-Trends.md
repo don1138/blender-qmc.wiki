@@ -158,3 +158,4 @@
 
 # Notes
 
+Sourced from all over the place — YouTube, Pinterest, Behance, and a whole lot of Google Search.
