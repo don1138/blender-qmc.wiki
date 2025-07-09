@@ -4,7 +4,7 @@
 
 # Swatches
 
-<!-- ![Blender QMC JA](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-ja.jpg) -->
+![Blender QMC WGSM & Coloro Color trends](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-wgan.webp)
 
 ## 2020
 
