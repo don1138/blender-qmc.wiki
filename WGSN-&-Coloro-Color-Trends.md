@@ -158,4 +158,5 @@
 
 # Notes
 
-Sourced from all over the place — YouTube, Pinterest, Behance, and a whole lot of Google Search. No Coloro > HEX conversion table was available, so these values are all grabbed by the Apple Color Picker.
+- Sourced from all over the place — **YouTube**, **Pinterest**, **Behance**, and a whole lot of **Google Search**.
+- No **Coloro > HEX** conversion table was available, so these values are all grabbed by the **Apple Color Picker**.
