@@ -39,6 +39,7 @@
 - **Viva Magenta**
 - **Peach Fuzz**
 - **Mocha Mousse**
+- **Cloud Dancer**
 
 ## SS2022 London
 - **Cascade**
