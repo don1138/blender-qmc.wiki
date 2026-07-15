@@ -1,4 +1,4 @@
-**A Collection of 64 Colors Calculated for Use on Fashion (Apparel, Footwear, Accessories), Interior Design, Consumer Electronics, Automotive, Home Appliances, Beauty/Cosmetics, Packaging, and Print Design**
+**A Collection of 69 Colors Calculated for Use on Fashion (Apparel, Footwear, Accessories), Interior Design, Consumer Electronics, Automotive, Home Appliances, Beauty/Cosmetics, Packaging, and Print Design**
 
 ---
 
@@ -153,6 +153,25 @@
 - **Clay** (Coloro 014-60-13)
 - **Pop Pink** (Coloro 151-73-22)
 
+**Autumn 2027 / Winter 2028**
+
+- **Russet**  (Coloro 013—30—24)
+- **Peaceful Lilac**  (Coloro 135—78—11)
+- **Maize**  (Coloro 036—65—23)
+- **Deep Green**  (Coloro 082—30—14)
+
+## 2028
+
+**Color of the Year**
+
+- **Radiant Earth** (Coloro 017-42-31)
+
+**Spring/Summer 2027**
+
+- **Serene Green** (Coloro 076-86-07)
+- **Positively Yellow** (Coloro 043-85-34)
+- **Flourish Pink** (Coloro 012-65-24)
+- **Offline Blue** (Coloro 123-52-27)
 
 ---
 
