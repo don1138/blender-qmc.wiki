@@ -12,776 +12,826 @@
 
 ### Gloss Brown
 
-- AMS10032 - Brown
-- AMS10045 - Brown
-- AMS10049 - Maroon 81352 / ANA 510
-- AMS10055 - DoT Highway Brown
-- AMS10059 - Brown
-- AMS10070 - Brown
-- AMS10075 - Brown
-- AMS10076 - Coast Guard Deck Red / Metallic Red-Brown
-- AMS10080 - Seal Brown / NASA Safety Brown
-- AMS10091 - Dark Oak
-- AMS10115 - Brown
-- AMS10219 - Brown
-- AMS10233 - Cocoa Brown / National Parks Service
-- AMS10260 - Brown
-- AMS10266 - Middlestone
-- AMS10324 - Brown
-- AMS10371 - Buff / TT-E-489
+| Color Number | Color Name                                |
+| ------------ | ----------------------------------------- |
+| 10032        | Brown                                     |
+| 10045        | Brown                                     |
+| 10049        | Maroon 81352 / ANA 510                    |
+| 10055        | DoT Highway Brown                         |
+| 10059        | Brown                                     |
+| 10070        | Brown                                     |
+| 10075        | Brown                                     |
+| 10076        | Coast Guard Deck Red / Metallic Red-Brown |
+| 10080        | Seal Brown / NASA Safety Brown            |
+| 10091        | Dark Oak                                  |
+| 10115        | Brown                                     |
+| 10219        | Brown                                     |
+| 10233        | Cocoa Brown / National Parks Service      |
+| 10260        | Brown                                     |
+| 10266        | Middlestone                               |
+| 10324        | Brown                                     |
+| 10371        | Buff / TT-E-489                           |
 
 ### Gloss Red
 
-- AMS11086 - DoT Highway Red
-- AMS11105 - OSHA Safety Red / DoT Highway Red
-- AMS11120 - OSHA Safety Red
-- AMS11136 - Insignia Red / Carmine Red
-- AMS11140 - OSHA Safety Red
-- AMS11302 - Red
-- AMS11310 - Post Office Red
-- AMS11328 - Red
-- AMS11330 - RCAF Snowbird Red I-4147
-- AMS11350 - Coast Guard Buoy Red
-- AMS11400 - Red
-- AMS11630 - Red
-- AMS11670 - Peach
+| Color Number | Color Name                        |
+| ------------ | --------------------------------- |
+| 11086        | DoT Highway Red                   |
+| 11105        | OSHA Safety Red / DoT Highway Red |
+| 11120        | OSHA Safety Red                   |
+| 11136        | Insignia Red / Carmine Red        |
+| 11140        | OSHA Safety Red                   |
+| 11302        | Red                               |
+| 11310        | Post Office Red                   |
+| 11328        | Red                               |
+| 11330        | RCAF Snowbird Red I-4147          |
+| 11350        | Coast Guard Buoy Red              |
+| 11400        | Red                               |
+| 11630        | Red                               |
+| 11670        | Peach                             |
 
 ### Gloss Orange
 
-- AMS12160 - Orange-Brown
-- AMS12197 - International Orange / ANA 508
-- AMS12199 - Coast Guard Red #40
-- AMS12215 - Orange
-- AMS12243 - DoT Highway Orange
-- AMS12246 - OSHA Safety Orange
-- AMS12250 - Coast Guard Orange
-- AMS12300 - OSHA Safety Orange
-- AMS12473 - Orange
-- AMS12648 - Orange
+| Color Number | Color Name                     |
+| ------------ | ------------------------------ |
+| 12160        | Orange-Brown                   |
+| 12197        | International Orange / ANA 508 |
+| 12199        | Coast Guard Red #40            |
+| 12215        | Orange                         |
+| 12243        | DoT Highway Orange             |
+| 12246        | OSHA Safety Orange             |
+| 12250        | Coast Guard Orange             |
+| 12300        | OSHA Safety Orange             |
+| 12473        | Orange                         |
+| 12648        | Orange                         |
 
 ### Gloss Yellow
 
-- AMS13275 - Post Office Yellow
-- AMS13415 - School Bus Yellow
-- AMS13432 - Yellow
-- AMS13507 - DoT Highway Yellow
-- AMS13522 - Yellow
-- AMS13523 - Yellow
-- AMS13531 - Beige
-- AMS13538 - DoT Highway Yellow / ANA 506
-- AMS13578 - Warm Gray
-- AMS13591 - OSHA Safety Yellow
-- AMS13594 - Aircraft Cream / ANA 507
-- AMS13596 - Yellow
-- AMS13613 - Buff
-- AMS13618 - Postal Service Cream
-- AMS13637 - Yellow
-- AMS13655 - OSHA Safety Yellow / ANA 505
-- AMS13670 - Yellow-Green
-- AMS13690 - Park Service Cream
-- AMS13695 - Ivory / Forest Service
-- AMS13711 - Yellow
-- AMS13740 - DLA Orphean Sand
-- AMS13814 - Yellow
+| Color Number | Color Name                   |
+| ------------ | ---------------------------- |
+| 13275        | Post Office Yellow           |
+| 13415        | School Bus Yellow            |
+| 13432        | Yellow                       |
+| 13507        | DoT Highway Yellow           |
+| 13522        | Yellow                       |
+| 13523        | Yellow                       |
+| 13531        | Beige                        |
+| 13538        | DoT Highway Yellow / ANA 506 |
+| 13578        | Warm Gray                    |
+| 13591        | OSHA Safety Yellow           |
+| 13594        | Aircraft Cream / ANA 507     |
+| 13596        | Yellow                       |
+| 13613        | Buff                         |
+| 13618        | Postal Service Cream         |
+| 13637        | Yellow                       |
+| 13655        | OSHA Safety Yellow / ANA 505 |
+| 13670        | Yellow-Green                 |
+| 13690        | Park Service Cream           |
+| 13695        | Ivory / Forest Service       |
+| 13711        | Yellow                       |
+| 13740        | DLA Orphean Sand             |
+| 13814        | Yellow                       |
 
 ### Gloss Green
 
-- AMS14036 - Green
-- AMS14050 - Army Green / NATO Green
-- AMS14052 - Marine Green #23
-- AMS14056 - Green
-- AMS14062 - Deep Green
-- AMS14064 - Green
-- AMS14066 - DoT Highway Green
-- AMS14077 - Green
-- AMS14079 - Green
-- AMS14081 - Sikorsky Green
-- AMS14084 - Green
-- AMS14090 - Green
-- AMS14097 - Green
-- AMS14109 - DoT Highway Green
-- AMS14110 - NASA Safety Medium Green
-- AMS14115 - Green
-- AMS14120 - OSHA Safety Green
-- AMS14151 - Green
-- AMS14158 - Green
-- AMS14159 - Green
-- AMS14187 - Oxygen Tank Green / ANA 503
-- AMS14193 - Coast Guard Green
-- AMS14223 - Green
-- AMS14241 - Green
-- AMS14255 - Green
-- AMS14257 - Green
-- AMS14260 - OSHA Safety Green
-- AMS14272 - Green
-- AMS14277 - Green
-- AMS14325 - Green
-- AMS14449 - Green
-- AMS14491 - Green
-- AMS14516 - Green
-- AMS14533 - Green
-- AMS14664 - Green
-- AMS14672 - Army Admin Vehicles
+| Color Number | Color Name                  |
+| ------------ | --------------------------- |
+| 14036        | Green                       |
+| 14050        | Army Green / NATO Green     |
+| 14052        | Marine Green #23            |
+| 14056        | Green                       |
+| 14062        | Deep Green                  |
+| 14064        | Green                       |
+| 14066        | DoT Highway Green           |
+| 14077        | Green                       |
+| 14079        | Green                       |
+| 14081        | Sikorsky Green              |
+| 14084        | Green                       |
+| 14090        | Green                       |
+| 14097        | Green                       |
+| 14109        | DoT Highway Green           |
+| 14110        | NASA Safety Medium Green    |
+| 14115        | Green                       |
+| 14120        | OSHA Safety Green           |
+| 14151        | Green                       |
+| 14158        | Green                       |
+| 14159        | Green                       |
+| 14187        | Oxygen Tank Green / ANA 503 |
+| 14193        | Coast Guard Green           |
+| 14223        | Green                       |
+| 14241        | Green                       |
+| 14255        | Green                       |
+| 14257        | Green                       |
+| 14260        | OSHA Safety Green           |
+| 14272        | Green                       |
+| 14277        | Green                       |
+| 14325        | Green                       |
+| 14449        | Green                       |
+| 14491        | Green                       |
+| 14516        | Green                       |
+| 14533        | Green                       |
+| 14664        | Green                       |
+| 14672        | Army Admin Vehicles         |
 
 ### Gloss Blue
 
-- AMS15042 - Sea Blue / Teal Blue / ANA 623
-- AMS15044 - Dark Blue / Insignia Blue / ANA 502
-- AMS15045 - Strata Blue / Air Force Blue / ANA 516
-- AMS15048 - Post Office Dark Blue
-- AMS15050 - Post Office Box
-- AMS15051 - RCAF Snowbird Blue I-6256
-- AMS15052 - Post Office Medium Blue
-- AMS15055 - Blue
-- AMS15056 - Blue
-- AMS15065 - DoT Highway Blue
-- AMS15080 - Handicap Blue
-- AMS15090 - DoT Highway Blue
-- AMS15092 - OSHA Safety Blue
-- AMS15095 - Post Office Light Blue
-- AMS15102 - OSHA Safety Blue / ANA 501
-- AMS15107 - Blue
-- AMS15109 - Blue
-- AMS15123 - Bright Blue
-- AMS15125 - Blue
-- AMS15177 - Clear Blue
-- AMS15180 - Blue / 85285
-- AMS15182 - Coast Guard Blue
-- AMS15187 - Blue
-- AMS15193 - Light Blue
-- AMS15200 - Blue
-- AMS15450 - Blue
-- AMS15526 - Blue
+| Color Number | Color Name                             |
+| ------------ | -------------------------------------- |
+| 15042        | Sea Blue / Teal Blue / ANA 623         |
+| 15044        | Dark Blue / Insignia Blue / ANA 502    |
+| 15045        | Strata Blue / Air Force Blue / ANA 516 |
+| 15048        | Post Office Dark Blue                  |
+| 15050        | Post Office Box                        |
+| 15051        | RCAF Snowbird Blue I-6256              |
+| 15052        | Post Office Medium Blue                |
+| 15055        | Blue                                   |
+| 15056        | Blue                                   |
+| 15065        | DoT Highway Blue                       |
+| 15080        | Handicap Blue                          |
+| 15090        | DoT Highway Blue                       |
+| 15092        | OSHA Safety Blue                       |
+| 15095        | Post Office Light Blue                 |
+| 15102        | OSHA Safety Blue / ANA 501             |
+| 15107        | Blue                                   |
+| 15109        | Blue                                   |
+| 15123        | Bright Blue                            |
+| 15125        | Blue                                   |
+| 15177        | Clear Blue                             |
+| 15180        | Blue / 85285                           |
+| 15182        | Coast Guard Blue                       |
+| 15187        | Blue                                   |
+| 15193        | Light Blue                             |
+| 15200        | Blue                                   |
+| 15450        | Blue                                   |
+| 15526        | Blue                                   |
 
 ### Gloss Grey
 
-- AMS16076 - Coast Guard Deck Gray
-- AMS16081 - Dark Gray / ANA 513
-- AMS16099 - Coast Guard Blue Gray
-- AMS16160 - Gray
-- AMS16165 - Gray
-- AMS16187 - Mechanic Gray Navy Standard
-- AMS16250 - Gray
-- AMS16251 - Gray
-- AMS16293 - Gray
-- AMS16307 - Machinery Gray
-- AMS16314 - Gray
-- AMS16329 - Gray
-- AMS16350 - Gray
-- AMS16357 - Gray
-- AMS16360 - Gray
-- AMS16376 - Blue
-- AMS16405 - Parchment
-- AMS16440 - Light Gray 85285 / 81352
-- AMS16473 - Aircraft Gray / NASA / ANA 512
-- AMS16480 - Canada 501-109 Gloss
-- AMS16492 - Dawn Gray
-- AMS16515 - Boeing Gray 707
-- AMS16555 - Gray
+| Color Number | Color Name                     |
+| ------------ | ------------------------------ |
+| 16076        | Coast Guard Deck Gray          |
+| 16081        | Dark Gray / ANA 513            |
+| 16099        | Coast Guard Blue Gray          |
+| 16160        | Gray                           |
+| 16165        | Gray                           |
+| 16187        | Mechanic Gray Navy Standard    |
+| 16250        | Gray                           |
+| 16251        | Gray                           |
+| 16293        | Gray                           |
+| 16307        | Machinery Gray                 |
+| 16314        | Gray                           |
+| 16329        | Gray                           |
+| 16350        | Gray                           |
+| 16357        | Gray                           |
+| 16360        | Gray                           |
+| 16376        | Blue                           |
+| 16405        | Parchment                      |
+| 16440        | Light Gray 85285 / 81352       |
+| 16473        | Aircraft Gray / NASA / ANA 512 |
+| 16480        | Canada 501-109 Gloss           |
+| 16492        | Dawn Gray                      |
+| 16515        | Boeing Gray 707                |
+| 16555        | Gray                           |
 
 ### Gloss Misc
 
-- AMS17038 - OSHA Black / ANA 515 / 622
-- AMS17043 - Gold
-- AMS17100 - Purple
-- AMS17142 - OSHA Safety Purple
-- AMS17155 - OSHA Safety Purple
-- AMS17178 - Silver/Aluminum Intl
-- AMS17773 - Blue White
-- AMS17778 -
-- AMS17855 -
-- AMS17860 - Coast Guard White
-- AMS17865 - Hawker Beechcraft White 17865
-- AMS17875 - Insignia White / ANA 511
-- AMS17877 - Coast Guard White
-- AMS17886 - Bone White
-- AMS17925 - Untinted White
-- AMS17930 - RCAF Snowbird White I-1310
+| Color Number | Color Name                    |       |                   |
+| ------------ | ----------------------------- | ----- | ----------------- |
+| 17038        | OSHA Black / ANA 515 / 622    |       |                   |
+| 17043        | Gold                          |       |                   |
+| 17100        | Purple                        |       |                   |
+| 17142        | OSHA Safety Purple            |       |                   |
+| 17155        | OSHA Safety Purple            |       |                   |
+| 17178        | Silver/Aluminum Intl          |       |                   |
+| 17773        | Blue White                    |       |                   |
+| 17778        | 17855                         | 17860 | Coast Guard White |
+| 17865        | Hawker Beechcraft White 17865 |       |                   |
+| 17875        | Insignia White / ANA 511      |       |                   |
+| 17877        | Coast Guard White             |       |                   |
+| 17886        | Bone White                    |       |                   |
+| 17925        | Untinted White                |       |                   |
+| 17930        | RCAF Snowbird White I-1310    |       |                   |
 
 ## SemiGloss
 
 ### SemiGloss Brown
 
-- AMS20040 - Brown
-- AMS20045 - Brown
-- AMS20059 - Forest Service Sign Standard
-- AMS20061 - Brown
-- AMS20062 - Brown
-- AMS20065 - Brown 356
-- AMS20068 - Madeira 1957
-- AMS20090 - Highland 480
-- AMS20095 - Brown
-- AMS20100 - Brown
-- AMS20109 - F. S. Seminal Brown
-- AMS20117 - Brown
-- AMS20122 - Brown
-- AMS20140 - Brown
-- AMS20150 - Coyote 476 / 498
-- AMS20152 - Brown
-- AMS20155 - Light Brown 493
-- AMS20170 - Olive Mohave
-- AMS20180 - Tan 499
-- AMS20206 - Brown
-- AMS20219 - Brown
-- AMS20220 - Light Coyote 481
-- AMS20227 - Brown
-- AMS20233 - Brown
-- AMS20252 - Rose
-- AMS20260 - Brown
-- AMS20266 - Brown
-- AMS20270 - Urban Tan 478
-- AMS20313 - Brown
-- AMS20318 - Brown
-- AMS20372 - Tan
-- AMS20400 - Brown
-- AMS20450 - Brown
-- AMS20460 - Mushroom
-- AMS20475 - Saudi Color #11 (Sang)
+| Color Number | Color Name                   |
+| ------------ | ---------------------------- |
+| 20040        | Brown                        |
+| 20045        | Brown                        |
+| 20059        | Forest Service Sign Standard |
+| 20061        | Brown                        |
+| 20062        | Brown                        |
+| 20065        | Brown 356                    |
+| 20068        | Madeira 1957                 |
+| 20090        | Highland 480                 |
+| 20095        | Brown                        |
+| 20100        | Brown                        |
+| 20109        | F. S. Seminal Brown          |
+| 20117        | Brown                        |
+| 20122        | Brown                        |
+| 20140        | Brown                        |
+| 20150        | Coyote 476 / 498             |
+| 20152        | Brown                        |
+| 20155        | Light Brown 493              |
+| 20170        | Olive Mohave                 |
+| 20180        | Tan 499                      |
+| 20206        | Brown                        |
+| 20219        | Brown                        |
+| 20220        | Light Coyote 481             |
+| 20227        | Brown                        |
+| 20233        | Brown                        |
+| 20252        | Rose                         |
+| 20260        | Brown                        |
+| 20266        | Brown                        |
+| 20270        | Urban Tan 478                |
+| 20313        | Brown                        |
+| 20318        | Brown                        |
+| 20372        | Tan                          |
+| 20400        | Brown                        |
+| 20450        | Brown                        |
+| 20460        | Mushroom                     |
+| 20475        | Saudi Color #11 (Sang)       |
 
 ### SemiGloss Red
 
-- AMS21105 - Red
-- AMS21136 - Red
-- AMS21158 - Red
-- AMS21302 - Red
-- AMS21310 - Red
-- AMS21400 - Red
-- AMS21433 - Red
-- AMS21575 - Red
-- AMS21643 - Red
-- AMS21667 - Red
-- AMS21668 - Red
-- AMS21670 - Red
+| Color Number | Color Name |
+| ------------ | ---------- |
+| 21105        | Red        |
+| 21136        | Red        |
+| 21158        | Red        |
+| 21302        | Red        |
+| 21310        | Red        |
+| 21400        | Red        |
+| 21433        | Red        |
+| 21575        | Red        |
+| 21643        | Red        |
+| 21667        | Red        |
+| 21668        | Red        |
+| 21670        | Red        |
 
 ### SemiGloss Orange
 
-- AMS22144 - Orange
-- AMS22190 - Orange
-- AMS22203 - Orange
-- AMS22246 - Orange
-- AMS22276 - Orange
-- AMS22356 - Orange
-- AMS22473 - Orange
-- AMS22510 - Orange
-- AMS22516 - Light Orange Brown
-- AMS22519 - Rosewood
-- AMS22544 - Orange
-- AMS22563 - Beachwood
-- AMS22630 - Buff
-- AMS22648 - Buff
+| Color Number | Color Name         |
+| ------------ | ------------------ |
+| 22144        | Orange             |
+| 22190        | Orange             |
+| 22203        | Orange             |
+| 22246        | Orange             |
+| 22276        | Orange             |
+| 22356        | Orange             |
+| 22473        | Orange             |
+| 22510        | Orange             |
+| 22516        | Light Orange Brown |
+| 22519        | Rosewood           |
+| 22544        | Orange             |
+| 22563        | Beachwood          |
+| 22630        | Buff               |
+| 22648        | Buff               |
 
 ### SemiGloss Yellow
 
-- AMS23275 - Yellow Orange
-- AMS23420 - Khaki 475
-- AMS23430 - Khaki P1
-- AMS23435 - Ligh Khaki 494
-- AMS23448 - Yellow
-- AMS23522 - Yellow
-- AMS23525 - Desert Sand 500/503
-- AMS23530 - Light Tan 479
-- AMS23531 - Light Mushroom
-- AMS23538 - Yellow
-- AMS23540 - Yellow
-- AMS23564 - Yellow
-- AMS23578 - Yellow
-- AMS23594 - Yellow
-- AMS23613 - Buff
-- AMS23617 - Yellow
-- AMS23619 - Yellow
-- AMS23640 - Yellow 13655
-- AMS23655 - Yellow
-- AMS23685 - Yellow
-- AMS23690 - Yellow
-- AMS23695 - Forest Service Sign Standard
-- AMS23697 - Sunglow
-- AMS23711 - Yellow
-- AMS23717 - Yellow
-- AMS23722 - Yellow
-- AMS23727 - Yellow
-- AMS23785 - Yellow
-- AMS23793 - Yellow
-- AMS23814 - Yellow
+| Color Number | Color Name                   |
+| ------------ | ---------------------------- |
+| 23275        | Yellow Orange                |
+| 23420        | Khaki 475                    |
+| 23430        | Khaki P1                     |
+| 23435        | Ligh Khaki 494               |
+| 23448        | Yellow                       |
+| 23522        | Yellow                       |
+| 23525        | Desert Sand 500/503          |
+| 23530        | Light Tan 479                |
+| 23531        | Light Mushroom               |
+| 23538        | Yellow                       |
+| 23540        | Yellow                       |
+| 23564        | Yellow                       |
+| 23578        | Yellow                       |
+| 23594        | Yellow                       |
+| 23613        | Buff                         |
+| 23617        | Yellow                       |
+| 23619        | Yellow                       |
+| 23640        | Yellow 13655                 |
+| 23655        | Yellow                       |
+| 23685        | Yellow                       |
+| 23690        | Yellow                       |
+| 23695        | Forest Service Sign Standard |
+| 23697        | Sunglow                      |
+| 23711        | Yellow                       |
+| 23717        | Yellow                       |
+| 23722        | Yellow                       |
+| 23727        | Yellow                       |
+| 23785        | Yellow                       |
+| 23793        | Yellow                       |
+| 23814        | Yellow                       |
 
 ### SemiGloss Green
 
-- AMS24052 - Marine Green #23
-- AMS24064 - Green
-- AMS24070 - Army Green 491
-- AMS24079 - Green
-- AMS24084 - Green
-- AMS24091 - Green
-- AMS24097 - Green
-- AMS24098 - Green
-- AMS24108 - Green
-- AMS24111 - Dark Green 455
-- AMS24112 - Green 474
-- AMS24119 - Marine OG Green
-- AMS24148 - Green
-- AMS24158 - Green
-- AMS24159 - Green
-- AMS24165 - Foliage Green 502/504
-- AMS24172a - MIL-P-24441 Primer
-- AMS24172b - Green
-- AMS24190 - Green
-- AMS24201 - Green
-- AMS24210 - Light Green 354
-- AMS24226 - Green
-- AMS24227 - Green
-- AMS24233 - Green
-- AMS24241 - Green
-- AMS24260 - Green
-- AMS24277 - Green
-- AMS24300 - Green
-- AMS24325 - Green
-- AMS24373 - Green
-- AMS24410 - Green
-- AMS24417 - Green
-- AMS24424 - Green
-- AMS24432 - Green
-- AMS24441 - Green
-- AMS24449 - Green
-- AMS24466 - Green
-- AMS24491 - Green
-- AMS24504 - Green
-- AMS24516 - Clipper Blue
-- AMS24518 - Green
-- AMS24525 - Green
-- AMS24533 - Seafoam Green
-- AMS24552 - Green
-- AMS24554 - Green
-- AMS24558 - Green
-- AMS24583 - Green
-- AMS24585 - Postal Green
-- AMS24664 - Green
-- AMS24670 - Green
-- AMS24672 - Green
+| Color Number | Color Name            |
+| ------------ | --------------------- |
+| 24052        | Marine Green #23      |
+| 24064        | Green                 |
+| 24070        | Army Green 491        |
+| 24079        | Green                 |
+| 24084        | Green                 |
+| 24091        | Green                 |
+| 24097        | Green                 |
+| 24098        | Green                 |
+| 24108        | Green                 |
+| 24111        | Dark Green 455        |
+| 24112        | Green 474             |
+| 24119        | Marine OG Green       |
+| 24148        | Green                 |
+| 24158        | Green                 |
+| 24159        | Green                 |
+| 24165        | Foliage Green 502/504 |
+| 24172a       | MIL-P-24441 Primer    |
+| 24172b       | Green                 |
+| 24190        | Green                 |
+| 24201        | Green                 |
+| 24210        | Light Green 354       |
+| 24226        | Green                 |
+| 24227        | Green                 |
+| 24233        | Green                 |
+| 24241        | Green                 |
+| 24260        | Green                 |
+| 24277        | Green                 |
+| 24300        | Green                 |
+| 24325        | Green                 |
+| 24373        | Green                 |
+| 24410        | Green                 |
+| 24417        | Green                 |
+| 24424        | Green                 |
+| 24432        | Green                 |
+| 24441        | Green                 |
+| 24449        | Green                 |
+| 24466        | Green                 |
+| 24491        | Green                 |
+| 24504        | Green                 |
+| 24516        | Clipper Blue          |
+| 24518        | Green                 |
+| 24525        | Green                 |
+| 24533        | Seafoam Green         |
+| 24552        | Green                 |
+| 24554        | Green                 |
+| 24558        | Green                 |
+| 24583        | Green                 |
+| 24585        | Postal Green          |
+| 24664        | Green                 |
+| 24670        | Green                 |
+| 24672        | Green                 |
 
 ### SemiGloss Blue
 
-- AMS25042 - Blue Sea / ANA 606
-- AMS25044 - RCAF Blue 25044
-- AMS25045 - Blue
-- AMS25048 - Blue
-- AMS25049 - Army Blue 450
-- AMS25051 - Blue
-- AMS25052 - Blue
-- AMS25053 - Royal Blue
-- AMS25056 - Blue
-- AMS25060 - Army Blue 451
-- AMS25095 - Blue
-- AMS25102 - Blue
-- AMS25109 - Blue
-- AMS25177 - Blue
-- AMS25183 - Blue
-- AMS25184 - Blue
-- AMS25185 - Blue
-- AMS25189 - Blue
-- AMS25190 - Blue
-- AMS25193 - Blue
-- AMS25200 - Blue
-- AMS25230 - Electrical Blue
-- AMS25237 - Blue
-- AMS25240 - Blue
-- AMS25299 - Blue
-- AMS25352 - Blue
-- AMS25414 - Blue
-- AMS25440 - Admiral Blue
-- AMS25488 - Blue
-- AMS25526 - Pastel Blue
-- AMS25530 - Carl Vinson Blue
-- AMS25550 - Blue
-- AMS25622 - Blue
-- AMS25630 - Blue
+| Color Number | Color Name         |
+| ------------ | ------------------ |
+| 25042        | Blue Sea / ANA 606 |
+| 25044        | RCAF Blue 25044    |
+| 25045        | Blue               |
+| 25048        | Blue               |
+| 25049        | Army Blue 450      |
+| 25051        | Blue               |
+| 25052        | Blue               |
+| 25053        | Royal Blue         |
+| 25056        | Blue               |
+| 25060        | Army Blue 451      |
+| 25095        | Blue               |
+| 25102        | Blue               |
+| 25109        | Blue               |
+| 25177        | Blue               |
+| 25183        | Blue               |
+| 25184        | Blue               |
+| 25185        | Blue               |
+| 25189        | Blue               |
+| 25190        | Blue               |
+| 25193        | Blue               |
+| 25200        | Blue               |
+| 25230        | Electrical Blue    |
+| 25237        | Blue               |
+| 25240        | Blue               |
+| 25299        | Blue               |
+| 25352        | Blue               |
+| 25414        | Blue               |
+| 25440        | Admiral Blue       |
+| 25488        | Blue               |
+| 25526        | Pastel Blue        |
+| 25530        | Carl Vinson Blue   |
+| 25550        | Blue               |
+| 25622        | Blue               |
+| 25630        | Blue               |
 
 ### SemiGloss Grey
 
-- AMS26008 - Exterior Deck Gray
-- AMS26044 - Gray
-- AMS26081 - Sea Plane Gray / ANA 625
-- AMS26099 - Gray
-- AMS26118 - Gray
-- AMS26120 - Gray
-- AMS26122 - Gray
-- AMS26132 - Slate Gray
-- AMS26134 - Gray / Filing Cabinet
-- AMS26152 - Gray
-- AMS26173 - Ocean Gray / NAVSEA
-- AMS26176 - Ocean Gray
-- AMS26187 - Gray
-- AMS26231 - Gray
-- AMS26250 - Gray
-- AMS26251 - Gray
-- AMS26255 - Dark Gray 509
-- AMS26260 - Urban Gray 501/505
-- AMS26270 - Interior Haze Gray
-- AMS26280 - Gray
-- AMS26290 - Gray
-- AMS26293 - Gray
-- AMS26295 - Gray 510
-- AMS26306 - Sand Gray
-- AMS26307 - Bulkhead Machinery Gray #30
-- AMS26314 - Gray
-- AMS26329 - Gray
-- AMS26357 - Gray
-- AMS26360 - Gray
-- AMS26373 - Light Gray #37
-- AMS26380 - Medium Gray 508
-- AMS26400 - Yellow Gray
-- AMS26405 - Gray
-- AMS26408 - Gray
-- AMS26420 - DLA Light Blue/Gray
-- AMS26424 - Gray
-- AMS26440 - Gray
-- AMS26480 - Canada 501-109
-- AMS26492 - Gray
-- AMS26493 - Pearl Gray
-- AMS26496 - Green Gray
-- AMS26521 - Gray
-- AMS26555 - Gray
-- AMS26559 - Parchment
-- AMS26586 - Gray
-- AMS26595 - Gray
-- AMS26622 - Gray
-- AMS26630 - Light Gray 507
+| Color Number | Color Name                  |
+| ------------ | --------------------------- |
+| 26008        | Exterior Deck Gray          |
+| 26044        | Gray                        |
+| 26081        | Sea Plane Gray / ANA 625    |
+| 26099        | Gray                        |
+| 26118        | Gray                        |
+| 26120        | Gray                        |
+| 26122        | Gray                        |
+| 26132        | Slate Gray                  |
+| 26134        | Gray / Filing Cabinet       |
+| 26152        | Gray                        |
+| 26173        | Ocean Gray / NAVSEA         |
+| 26176        | Ocean Gray                  |
+| 26187        | Gray                        |
+| 26231        | Gray                        |
+| 26250        | Gray                        |
+| 26251        | Gray                        |
+| 26255        | Dark Gray 509               |
+| 26260        | Urban Gray 501/505          |
+| 26270        | Interior Haze Gray          |
+| 26280        | Gray                        |
+| 26290        | Gray                        |
+| 26293        | Gray                        |
+| 26295        | Gray 510                    |
+| 26306        | Sand Gray                   |
+| 26307        | Bulkhead Machinery Gray #30 |
+| 26314        | Gray                        |
+| 26329        | Gray                        |
+| 26357        | Gray                        |
+| 26360        | Gray                        |
+| 26373        | Light Gray #37              |
+| 26380        | Medium Gray 508             |
+| 26400        | Yellow Gray                 |
+| 26405        | Gray                        |
+| 26408        | Gray                        |
+| 26420        | DLA Light Blue/Gray         |
+| 26424        | Gray                        |
+| 26440        | Gray                        |
+| 26480        | Canada 501-109              |
+| 26492        | Gray                        |
+| 26493        | Pearl Gray                  |
+| 26496        | Green Gray                  |
+| 26521        | Gray                        |
+| 26555        | Gray                        |
+| 26559        | Parchment                   |
+| 26586        | Gray                        |
+| 26595        | Gray                        |
+| 26622        | Gray                        |
+| 26630        | Light Gray 507              |
 
 ### SemiGloss Misc
 
-- AMS27038 - ANA 514
-- AMS27040 - Filing Cabinet Black
-- AMS27041 - Black
-- AMS27043 - Gold
-- AMS27142 - Misc Purple
-- AMS27144 - Misc Purple
-- AMS27160 - Misc Purple
-- AMS27722 - Misc White
-- AMS27769 - Parchment
-- AMS27778 - Candlelight
-- AMS27780 - Misc White
-- AMS27855 - Misc Yellow White
-- AMS27875 - ANA 626
-- AMS27880 - Misc White
-- AMS27885 - White 506
-- AMS27886 - Misc White
-- AMS27925 - Misc White
+| Color Number | Color Name           |
+| ------------ | -------------------- |
+| 27038        | ANA 514              |
+| 27040        | Filing Cabinet Black |
+| 27041        | Black                |
+| 27043        | Gold                 |
+| 27142        | Misc Purple          |
+| 27144        | Misc Purple          |
+| 27160        | Misc Purple          |
+| 27722        | Misc White           |
+| 27769        | Parchment            |
+| 27778        | Candlelight          |
+| 27780        | Misc White           |
+| 27855        | Misc Yellow White    |
+| 27875        | ANA 626              |
+| 27880        | Misc White           |
+| 27885        | White 506            |
+| 27886        | Misc White           |
+| 27925        | Misc White           |
 
 ### SemiGloss Fluorescent
 
-- AMS28913 - Fluorescent Red
-- AMS28915 - Fluorescent Orange
+| Color Number | Color Name         |
+| ------------ | ------------------ |
+| 28913        | Fluorescent Red    |
+| 28915        | Fluorescent Orange |
 
 ## Matte
 
 ### Matte Brown
 
-- AMS30037 - U.S. Army #561 / Bark Brown
-- AMS30040 - Brown
-- AMS30045 - Brown
-- AMS30051 - Brown 383 Camouflage
-- AMS30059 - Brown
-- AMS30063 - U.S. Army #530 Dark Brown
-- AMS30097 - Earth Brown Camo
-- AMS30098 - U.S. Army #529 Brown
-- AMS30099 - Earth Brown
-- AMS30108 - Walnut Brown
-- AMS30109 - Dull Red / ANA 618
-- AMS30111 - Maroon Olympic Russet / Park Service Brown
-- AMS30117 - Brown International
-- AMS30118 - Field Drab Camo / ANA 617
-- AMS30140 - Brown International
-- AMS30145 - Butternut Stain
-- AMS30160 - Brown
-- AMS30166 - Brown
-- AMS30169 - U.S. Army #450 / Tan
-- AMS30206 - Brown
-- AMS30215 - Brown
-- AMS30219 - Sierra Tan / ANA 628
-- AMS30227 - Brown
-- AMS30233 - Brown
-- AMS30252 - Rust Red
-- AMS30257 - Earth Yellow
-- AMS30266 - Tan / ANA 615
-- AMS30267 - U.S. Army #M-1 / Khaki
-- AMS30277 - Sand
-- AMS30279 - Desert Sand / ANA 616
-- AMS30313 - Desert Sand
-- AMS30315 - Desert Sand Camo
-- AMS30318 - Brown
-- AMS30324 - Desert Sand
-- AMS30340 - Tan 380
-- AMS30372 - Brown
-- AMS30373 - U.S. Army #525 / Tan
-- AMS30450 - Beige
-- AMS30475 - Saudi Color #11 (Sang)
-- AMS30480 - Tan 459
+| Color Number | Color Name                                 |
+| ------------ | ------------------------------------------ |
+| 30037        | U.S. Army #561 / Bark Brown                |
+| 30040        | Brown                                      |
+| 30045        | Brown                                      |
+| 30051        | Brown 383 Camouflage                       |
+| 30059        | Brown                                      |
+| 30063        | U.S. Army #530 Dark Brown                  |
+| 30097        | Earth Brown Camo                           |
+| 30098        | U.S. Army #529 Brown                       |
+| 30099        | Earth Brown                                |
+| 30108        | Walnut Brown                               |
+| 30109        | Dull Red / ANA 618                         |
+| 30111        | Maroon Olympic Russet / Park Service Brown |
+| 30117        | Brown International                        |
+| 30118        | Field Drab Camo / ANA 617                  |
+| 30140        | Brown International                        |
+| 30145        | Butternut Stain                            |
+| 30160        | Brown                                      |
+| 30166        | Brown                                      |
+| 30169        | U.S. Army #450 / Tan                       |
+| 30206        | Brown                                      |
+| 30215        | Brown                                      |
+| 30219        | Sierra Tan / ANA 628                       |
+| 30227        | Brown                                      |
+| 30233        | Brown                                      |
+| 30252        | Rust Red                                   |
+| 30257        | Earth Yellow                               |
+| 30266        | Tan / ANA 615                              |
+| 30267        | U.S. Army #M-1 / Khaki                     |
+| 30277        | Sand                                       |
+| 30279        | Desert Sand / ANA 616                      |
+| 30313        | Desert Sand                                |
+| 30315        | Desert Sand Camo                           |
+| 30318        | Brown                                      |
+| 30324        | Desert Sand                                |
+| 30340        | Tan 380                                    |
+| 30372        | Brown                                      |
+| 30373        | U.S. Army #525 / Tan                       |
+| 30450        | Beige                                      |
+| 30475        | Saudi Color #11 (Sang)                     |
+| 30480        | Tan 459                                    |
 
 ### Matte Red
 
-- AMS31090 - Earth Red Camo
-- AMS31100 - U.S. Army #453 / Maroon
-- AMS31136 - Red International / CARC Aircraft Red / ANA 619
-- AMS31158 - Light Red International
-- AMS31302 - Red
-- AMS31310 - Red
-- AMS31348 - U.S. Army #2501/2502/2510 / Scarlet
-- AMS31400 - Red
-- AMS31433 - Red
-- AMS31575 - Red
-- AMS31638 - Red
-- AMS31643 - Red
-- AMS31667 - Tan
-- AMS31668 - Red
-- AMS31669 - Red
-- AMS31670 - Red
+| Color Number | Color Name                                      |
+| ------------ | ----------------------------------------------- |
+| 31090        | Earth Red Camo                                  |
+| 31100        | U.S. Army #453 / Maroon                         |
+| 31136        | Red International / CARC Aircraft Red / ANA 619 |
+| 31158        | Light Red International                         |
+| 31302        | Red                                             |
+| 31310        | Red                                             |
+| 31348        | U.S. Army #2501/2502/2510 / Scarlet             |
+| 31400        | Red                                             |
+| 31433        | Red                                             |
+| 31575        | Red                                             |
+| 31638        | Red                                             |
+| 31643        | Red                                             |
+| 31667        | Tan                                             |
+| 31668        | Red                                             |
+| 31669        | Red                                             |
+| 31670        | Red                                             |
 
 ### Matte Orange
 
-- AMS32169 - Orange
-- AMS32246 - Navy Torpedo
-- AMS32276 - Orange
-- AMS32356 - Orange
-- AMS32473 - Orange
-- AMS32516 - Orange
-- AMS32540 - Naviar Flat Orange #1
-- AMS32544 - Orange
-- AMS32555 - Orange
-- AMS32630 - Orange
-- AMS32648 - Orange
+| Color Number | Color Name            |
+| ------------ | --------------------- |
+| 32169        | Orange                |
+| 32246        | Navy Torpedo          |
+| 32276        | Orange                |
+| 32356        | Orange                |
+| 32473        | Orange                |
+| 32516        | Orange                |
+| 32540        | Naviar Flat Orange #1 |
+| 32544        | Orange                |
+| 32555        | Orange                |
+| 32630        | Orange                |
+| 32648        | Orange                |
 
 ### Matte Yellow
 
-- AMS33070 - Olive Drab Camo
-- AMS33105 - Field Drab Camouflage
-- AMS33245 - Earth Yellow Camouflage
-- AMS33275 - Yellow
-- AMS33303 - Sand Camouflage
-- AMS33434 - Yellow
-- AMS33440 - Green Gold Stain
-- AMS33446 - Tan 686A Camouflage
-- AMS33448 - Yellow
-- AMS33481 - Yellow
-- AMS33510 - Dark Sandstone Camouflage
-- AMS33522 - Tan
-- AMS33531 - Sand
-- AMS33538 - Yellow International / Traffic Yellow / ANA 614
-- AMS33564 - Yellow
-- AMS33578 - Yellow
-- AMS33613 - Yellow
-- AMS33617 - Sand / Tt-P-47
-- AMS33637 - Yellow
-- AMS33654 - U.S. Army #558 / Gold
-- AMS33655 - Yellow
-- AMS33685 - Yellow
-- AMS33690 - Very Light Sand
-- AMS33695 - Yellow
-- AMS33696 - Yellow
-- AMS33711 - Tan
-- AMS33717 - Yellow
-- AMS33722 - Yellow
-- AMS33727 - Yellow
-- AMS33793 - Yellow
-- AMS33798 - Yellow
-- AMS33814 - Yellow
+| Color Number | Color Name                                      |
+| ------------ | ----------------------------------------------- |
+| 33070        | Olive Drab Camo                                 |
+| 33105        | Field Drab Camouflage                           |
+| 33245        | Earth Yellow Camouflage                         |
+| 33275        | Yellow                                          |
+| 33303        | Sand Camouflage                                 |
+| 33434        | Yellow                                          |
+| 33440        | Green Gold Stain                                |
+| 33446        | Tan 686A Camouflage                             |
+| 33448        | Yellow                                          |
+| 33481        | Yellow                                          |
+| 33510        | Dark Sandstone Camouflage                       |
+| 33522        | Tan                                             |
+| 33531        | Sand                                            |
+| 33538        | Yellow International / Traffic Yellow / ANA 614 |
+| 33564        | Yellow                                          |
+| 33578        | Yellow                                          |
+| 33613        | Yellow                                          |
+| 33617        | Sand / Tt-P-47                                  |
+| 33637        | Yellow                                          |
+| 33654        | U.S. Army #558 / Gold                           |
+| 33655        | Yellow                                          |
+| 33685        | Yellow                                          |
+| 33690        | Very Light Sand                                 |
+| 33695        | Yellow                                          |
+| 33696        | Yellow                                          |
+| 33711        | Tan                                             |
+| 33717        | Yellow                                          |
+| 33722        | Yellow                                          |
+| 33727        | Yellow                                          |
+| 33793        | Yellow                                          |
+| 33798        | Yellow                                          |
+| 33814        | Yellow                                          |
 
 ### Matte Green
 
-- AMS34031 - Aircraft Green Camouflage
-- AMS34052 - Marine Green #23
-- AMS34057 - U.S. Army #297 / Rifle Green
-- AMS34058 - Dark Blue Green
-- AMS34064 - Olive Drab 85285
-- AMS34065 - U.S. Army #2209 / Green
-- AMS34076 - U.S. Army / Ranger Green
-- AMS34078 - U.S. Army #2247/2248 / OD Green
-- AMS34079 - Army Forest Green / ANA 631
-- AMS34080 - U.S. Army #2212 / Green
-- AMS34082 - Dark Green Camouflage
-- AMS34083 - Air Force Forest Green
-- AMS34084 - Dark Green Camo
-- AMS34085 - U.S. Army Green #2243 / Green
-- AMS34086 - Army Forest Green Camo
-- AMS34087 - U.S. Army #523 / Belleau Wood Green
-- AMS34088 - Olive Drab CARC
-- AMS34089 - Light Green Camo
-- AMS34090 - Green
-- AMS34092 - Gunship Green / ANA 612
-- AMS34094 - Green 383 Camouflage
-- AMS34095 - Field Green
-- AMS34096 - Green
-- AMS34097 - Field Green / ANA 627
-- AMS34098 - Green
-- AMS34101 - U.S. Army #528 / Dark Green
-- AMS34102 - Dark Green
-- AMS34108 - Dark Green International / Navy Torpedo
-- AMS34127 - Light Green Camo
-- AMS34128 - Green
-- AMS34129 - Navair Flat Green #2
-- AMS34130 - Munsell Color 10y3/3
-- AMS34138 - Green
-- AMS34148 - Green
-- AMS34150 - U.S. Army #562 / Moss Green
-- AMS34151 - Interior Green TT-P-1757 / ANA 611
-- AMS34158 - Blue Drab
-- AMS34159 - Green
-- AMS34160 - Foliage Green
-- AMS34170 - Navair Flat Green #1
-- AMS34201 - Green
-- AMS34202 - U.S. Army #526 / Pale Green
-- AMS34203 - U.S. Army #560 / Light Sage
-- AMS34226 - NASA Primer
-- AMS34227 - Green
-- AMS34230 - Green
-- AMS34233 - Green
-- AMS34241 - Green
-- AMS34256 - U.S. Army #527 / Olive
-- AMS34258 - Green
-- AMS34259 - Green
-- AMS34272 - Green
-- AMS34277 - Sea Mist Green
-- AMS34300 - Green
-- AMS34325 - Green
-- AMS34350 - Forest Service Green
-- AMS34373 - Sagebrush
-- AMS34410 - Green
-- AMS34414 - Green
-- AMS34424 - ANA 610
-- AMS34432 - Green
-- AMS34441 - Green
-- AMS34449 - Light Green International
-- AMS34491 - Green
-- AMS34504 - Green
-- AMS34516 - Green
-- AMS34518 - Green
-- AMS34524 - Green
-- AMS34533 - Green
-- AMS34540 - Green
-- AMS34552 - Green
-- AMS34554 - Public Building Standard
-- AMS34558 - Light Green International
-- AMS34583 - Green
-- AMS34666 - Green
-- AMS34670 - Green
-- AMS34672 - Pastel Blue
+| Color Number | Color Name                              |
+| ------------ | --------------------------------------- |
+| 34031        | Aircraft Green Camouflage               |
+| 34052        | Marine Green #23                        |
+| 34057        | U.S. Army #297 / Rifle Green            |
+| 34058        | Dark Blue Green                         |
+| 34064        | Olive Drab 85285                        |
+| 34065        | U.S. Army #2209 / Green                 |
+| 34076        | U.S. Army / Ranger Green                |
+| 34078        | U.S. Army #2247/2248 / OD Green         |
+| 34079        | Army Forest Green / ANA 631             |
+| 34080        | U.S. Army #2212 / Green                 |
+| 34082        | Dark Green Camouflage                   |
+| 34083        | Air Force Forest Green                  |
+| 34084        | Dark Green Camo                         |
+| 34085        | U.S. Army Green #2243 / Green           |
+| 34086        | Army Forest Green Camo                  |
+| 34087        | U.S. Army #523 / Belleau Wood Green     |
+| 34088        | Olive Drab CARC                         |
+| 34089        | Light Green Camo                        |
+| 34090        | Green                                   |
+| 34092        | Gunship Green / ANA 612                 |
+| 34094        | Green 383 Camouflage                    |
+| 34095        | Field Green                             |
+| 34096        | Green                                   |
+| 34097        | Field Green / ANA 627                   |
+| 34098        | Green                                   |
+| 34101        | U.S. Army #528 / Dark Green             |
+| 34102        | Dark Green                              |
+| 34108        | Dark Green International / Navy Torpedo |
+| 34127        | Light Green Camo                        |
+| 34128        | Green                                   |
+| 34129        | Navair Flat Green #2                    |
+| 34130        | Munsell Color 10y3/3                    |
+| 34138        | Green                                   |
+| 34148        | Green                                   |
+| 34150        | U.S. Army #562 / Moss Green             |
+| 34151        | Interior Green TT-P-1757 / ANA 611      |
+| 34158        | Blue Drab                               |
+| 34159        | Green                                   |
+| 34160        | Foliage Green                           |
+| 34170        | Navair Flat Green #1                    |
+| 34201        | Green                                   |
+| 34202        | U.S. Army #526 / Pale Green             |
+| 34203        | U.S. Army #560 / Light Sage             |
+| 34226        | NASA Primer                             |
+| 34227        | Green                                   |
+| 34230        | Green                                   |
+| 34233        | Green                                   |
+| 34241        | Green                                   |
+| 34256        | U.S. Army #527 / Olive                  |
+| 34258        | Green                                   |
+| 34259        | Green                                   |
+| 34272        | Green                                   |
+| 34277        | Sea Mist Green                          |
+| 34300        | Green                                   |
+| 34325        | Green                                   |
+| 34350        | Forest Service Green                    |
+| 34373        | Sagebrush                               |
+| 34410        | Green                                   |
+| 34414        | Green                                   |
+| 34424        | ANA 610                                 |
+| 34432        | Green                                   |
+| 34441        | Green                                   |
+| 34449        | Light Green International               |
+| 34491        | Green                                   |
+| 34504        | Green                                   |
+| 34516        | Green                                   |
+| 34518        | Green                                   |
+| 34524        | Green                                   |
+| 34533        | Green                                   |
+| 34540        | Green                                   |
+| 34552        | Green                                   |
+| 34554        | Public Building Standard                |
+| 34558        | Light Green International               |
+| 34583        | Green                                   |
+| 34666        | Green                                   |
+| 34670        | Green                                   |
+| 34672        | Pastel Blue                             |
 
 ### Matte Blue
 
-- AMS35039 - U.S. Army #2307 / Marine Dark Blue
-- AMS35040 - U.S. Army #2312 / Marine Dark Blue
-- AMS35041 - U.S. Army #450 / Blue
-- AMS35042 - Sea Blue / ANA 607
-- AMS35043 - U.S. Army #3378 / Blue
-- AMS35044 - Aircraft Insignia Blue / ANA 605
-- AMS35045 - Blue
-- AMS35046 - U.S. Army #2319 / Sky Blue
-- AMS35047 - U.S. Army #451 / Blue
-- AMS35048 - Blue
-- AMS35052 - Blue
-- AMS35056 - Blue
-- AMS35095 - Blue
-- AMS35109 - Light Blue International
-- AMS35164 - Navy Blue 212 / ANA 608
-- AMS35177 - Blue
-- AMS35180 - Blue
-- AMS35183 - Blue
-- AMS35189 - Blue
-- AMS35190 - Blue
-- AMS35193 - Blue
-- AMS35231 - ANA 609
-- AMS35237 - Blue Gray
-- AMS35240 - Blue
-- AMS35250 - UN Flag Blue
-- AMS35260 - Forest Service Blue
-- AMS35275 - Blue
-- AMS35299 - Blue
-- AMS35352 - Blue
-- AMS35414 - Blue Green
-- AMS35450 - Blue
-- AMS35466 - Blue
-- AMS35488 - Blue
-- AMS35526 - Blue
-- AMS35550 - Blue
-- AMS35622 - Blue
-- AMS35630 - Blue
+| Color Number | Color Name                         |
+| ------------ | ---------------------------------- |
+| 35039        | U.S. Army #2307 / Marine Dark Blue |
+| 35040        | U.S. Army #2312 / Marine Dark Blue |
+| 35041        | U.S. Army #450 / Blue              |
+| 35042        | Sea Blue / ANA 607                 |
+| 35043        | U.S. Army #3378 / Blue             |
+| 35044        | Aircraft Insignia Blue / ANA 605   |
+| 35045        | Blue                               |
+| 35046        | U.S. Army #2319 / Sky Blue         |
+| 35047        | U.S. Army #451 / Blue              |
+| 35048        | Blue                               |
+| 35052        | Blue                               |
+| 35056        | Blue                               |
+| 35095        | Blue                               |
+| 35109        | Light Blue International           |
+| 35164        | Navy Blue 212 / ANA 608            |
+| 35177        | Blue                               |
+| 35180        | Blue                               |
+| 35183        | Blue                               |
+| 35189        | Blue                               |
+| 35190        | Blue                               |
+| 35193        | Blue                               |
+| 35231        | ANA 609                            |
+| 35237        | Blue Gray                          |
+| 35240        | Blue                               |
+| 35250        | UN Flag Blue                       |
+| 35260        | Forest Service Blue                |
+| 35275        | Blue                               |
+| 35299        | Blue                               |
+| 35352        | Blue                               |
+| 35414        | Blue Green                         |
+| 35450        | Blue                               |
+| 35466        | Blue                               |
+| 35488        | Blue                               |
+| 35526        | Blue                               |
+| 35550        | Blue                               |
+| 35622        | Blue                               |
+| 35630        | Blue                               |
 
 ### Matte Grey
 
-- AMS36007 - U.S. Army #548 / Slate Gray
-- AMS36076 - Navy Gray #2 / Dark Gray
-- AMS36081 - Deep Gray / F-4 Aircraft
-- AMS36099 - Dark Blue Gray
-- AMS36118 - Gunship Gray / ANA 603
-- AMS36134 - Gray
-- AMS36152 - Gray
-- AMS36170 - Camouflage Gray
-- AMS36173 - Ocean Gray / NAVSEA
-- AMS36176 - Ocean Gray
-- AMS36231 - Gray International / Aircraft Gray / ANA 621
-- AMS36251 - Gray
-- AMS36270 - Haze Gray
-- AMS36280 - Gray
-- AMS36293 - Gray
-- AMS36300 - Aircraft Gray Camouflage
-- AMS36306 - Gray
-- AMS36307 - Bulkhead Gray
-- AMS36314 - Gray
-- AMS36320 - Gray
-- AMS36356 - U.S. Army #2246 / Pewter
-- AMS36357 - Gray
-- AMS36373 - Gray
-- AMS36375 - Medium Gray
-- AMS36405 - Gray
-- AMS36415 - Beige Gray Stain
-- AMS36424 - Gray
-- AMS36440 - Light Gray 81352 / ANA 602 / 620
-- AMS36463 - Gray
-- AMS36473 - Gray
-- AMS36480 - Canada 501-109
-- AMS36492 - Gray
-- AMS36495 - Gray
-- AMS36521 - Gray
-- AMS36555 - Beige
-- AMS36559 - Gray
-- AMS36586 - Gray
-- AMS36595 - Gray
-- AMS36622 - Gray
-- AMS36628 - Gray
-- AMS36642 - Gray
-- AMS36650 - DLA Light Blue / Gray
+| Color Number | Color Name                                   |
+| ------------ | -------------------------------------------- |
+| 36007        | U.S. Army #548 / Slate Gray                  |
+| 36076        | Navy Gray #2 / Dark Gray                     |
+| 36081        | Deep Gray / F-4 Aircraft                     |
+| 36099        | Dark Blue Gray                               |
+| 36118        | Gunship Gray / ANA 603                       |
+| 36134        | Gray                                         |
+| 36152        | Gray                                         |
+| 36170        | Camouflage Gray                              |
+| 36173        | Ocean Gray / NAVSEA                          |
+| 36176        | Ocean Gray                                   |
+| 36231        | Gray International / Aircraft Gray / ANA 621 |
+| 36251        | Gray                                         |
+| 36270        | Haze Gray                                    |
+| 36280        | Gray                                         |
+| 36293        | Gray                                         |
+| 36300        | Aircraft Gray Camouflage                     |
+| 36306        | Gray                                         |
+| 36307        | Bulkhead Gray                                |
+| 36314        | Gray                                         |
+| 36320        | Gray                                         |
+| 36356        | U.S. Army #2246 / Pewter                     |
+| 36357        | Gray                                         |
+| 36373        | Gray                                         |
+| 36375        | Medium Gray                                  |
+| 36405        | Gray                                         |
+| 36415        | Beige Gray Stain                             |
+| 36424        | Gray                                         |
+| 36440        | Light Gray 81352 / ANA 602 / 620             |
+| 36463        | Gray                                         |
+| 36473        | Gray                                         |
+| 36480        | Canada 501-109                               |
+| 36492        | Gray                                         |
+| 36495        | Gray                                         |
+| 36521        | Gray                                         |
+| 36555        | Beige                                        |
+| 36559        | Gray                                         |
+| 36586        | Gray                                         |
+| 36595        | Gray                                         |
+| 36622        | Gray                                         |
+| 36628        | Gray                                         |
+| 36642        | Gray                                         |
+| 36650        | DLA Light Blue / Gray                        |
 
 ### Matte Misc
 
-- AMS37029 - U.S. Army #477 / Black
-- AMS37030 - Black Camouflage
-- AMS37031 - Interior Aircraft Black / Camouflage
-- AMS37032 - U.S. Army #557 / Black
-- AMS37033 - U.S. Army #458 / Black
-- AMS37034 - U.S. Army #3202 / Black
-- AMS37038 - Black International / Navy #3 Black / ANA 604
-- AMS37039 - U.S. Army #2607 / Black
-- AMS37056 - Misc
-- AMS37100 - Violet
-- AMS37142 - Misc
-- AMS37144 - Misc
-- AMS37150 - Misc
-- AMS37200 - Misc
-- AMS37490 - U.S. Army #559 / Dark Cream
-- AMS37500 - U.S. Army #524 / Cream
-- AMS37722 - Misc
-- AMS37769 - Misc
-- AMS37778 - Misc
-- AMS37855 - Eggshell / Ivory
-- AMS37875 - White Intl / ACFT Insignia White / ANA 601
-- AMS37886 - Misc
-- AMS37925 - Misc
-- AMS37970 - U.S. Army #521 / White
-- AMS37971 - U.S. Army #2414 / White
+| Color Number | Color Name                                    |
+| ------------ | --------------------------------------------- |
+| 37029        | U.S. Army #477 / Black                        |
+| 37030        | Black Camouflage                              |
+| 37031        | Interior Aircraft Black / Camouflage          |
+| 37032        | U.S. Army #557 / Black                        |
+| 37033        | U.S. Army #458 / Black                        |
+| 37034        | U.S. Army #3202 / Black                       |
+| 37038        | Black International / Navy #3 Black / ANA 604 |
+| 37039        | U.S. Army #2607 / Black                       |
+| 37056        | Misc                                          |
+| 37100        | Violet                                        |
+| 37142        | Misc                                          |
+| 37144        | Misc                                          |
+| 37150        | Misc                                          |
+| 37200        | Misc                                          |
+| 37490        | U.S. Army #559 / Dark Cream                   |
+| 37500        | U.S. Army #524 / Cream                        |
+| 37722        | Misc                                          |
+| 37769        | Misc                                          |
+| 37778        | Misc                                          |
+| 37855        | Eggshell / Ivory                              |
+| 37875        | White Intl / ACFT Insignia White / ANA 601    |
+| 37886        | Misc                                          |
+| 37925        | Misc                                          |
+| 37970        | U.S. Army #521 / White                        |
+| 37971        | U.S. Army #2414 / White                       |
 
 ### Matte Fluorescent
 
-- AMS38901 - Fluorescent Green
-- AMS38903 - Fluorescent Orange
-- AMS38905 - Fluorescent Red
-- AMS38907 - Fluorescent Yellow
+| Color Number | Color Name         |
+| ------------ | ------------------ |
+| 38901        | Fluorescent Green  |
+| 38903        | Fluorescent Orange |
+| 38905        | Fluorescent Red    |
+| 38907        | Fluorescent Yellow |
 
 ---
 
