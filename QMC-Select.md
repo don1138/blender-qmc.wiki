@@ -8,10 +8,10 @@ Selected for their unusual histories, specialized uses, or simply because they a
 
 | Color Name                       | Notes |
 | -------------------------------- | ----- |
-| International Orange Engineering | |
+| International Orange Engineering | A redder variant traditionally used by military contractors and in engineering; associated with Federal Standard 595 color 12197. |
 | Scarlet                          | |
 | Vermilion                        | |
-| International Orange Aerospace   | |
+| International Orange Aerospace   | A high-visibility orange used on NASA pressure suits and the Bell X-1 aircraft. |
 | Persimmon                        | |
 | Persian Orange                   | |
 | Buff                             | |
@@ -20,14 +20,14 @@ Selected for their unusual histories, specialized uses, or simply because they a
 | Saffron                          | |
 | Finally Healing                  | |
 | Cosmic Spectrum Green            | The original green result from the Cosmic Spectrum project, later traced to a calculation error and corrected to Cosmic Latte. |
-| Phthalo Green                    | |
+| Phthalo Green                    | A brilliant synthetic pigment introduced in 1938 as a safer, more permanent alternative to older emerald greens. More recently, it became an internet favorite, jokingly described as "men's favorite color." |
 | Viridian                         | |
 | Olo                              | Named for the 0-1-0 activation of the eye's cone cells. The experimental color lies outside normal human vision; this is a screen-displayable approximation. |
 | Cerulean                         | |
 | Cerulean Green                   | |
-| Klein Blue                       | |
+| Klein Blue                       | An intense ultramarine developed by artist Yves Klein and paint supplier Édouard Adam. Klein registered its binder process in 1960, not the color itself. |
 | Cerulean Blue                    | |
-| Phthalo Blue                     | |
+| Phthalo Blue                     | An intense synthetic pigment introduced in the 1930s as a more reliable alternative to Prussian blue. |
 | Lavender                         | |
 | Periwinkle                       | |
 | Ultramarine                      | |
