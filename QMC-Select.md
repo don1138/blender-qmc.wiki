@@ -2,6 +2,8 @@
 
 Selected for their unusual histories, specialized uses, or simply because they are interesting.
 
+![Blender QMC Select](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-select.jpg)
+
 ---
 
 # Colors
