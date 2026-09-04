@@ -15,7 +15,7 @@ Selected for their unusual histories, specialized uses, or simply because they a
 | Persimmon                        | |
 | Persian Orange                   | |
 | Buff                             | |
-| Cosmic Latte                     | The beige-white calculated as the average visible color of light from more than 200,000 galaxies. |
+| Cosmic Latte                     | The calculated average color of the universe, based on light from more than 200,000 galaxies. |
 | Amber                            | |
 | Saffron                          | |
 | Finally Healing                  | |
