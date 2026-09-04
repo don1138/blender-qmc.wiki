@@ -1,4 +1,4 @@
-**A Curated Collection of 42 Distinctive Colors**
+**A Curated Collection of 46 Distinctive Colors**
 
 Selected for their unusual histories, specialized uses, or simply because they are interesting.
 
@@ -15,10 +15,13 @@ Selected for their unusual histories, specialized uses, or simply because they a
 | Persimmon                        | |
 | Persian Orange                   | |
 | Buff                             | |
+| Gamboge                          | A historic yellow pigment made from the resin of Garcinia trees. It reached Europe from Asia by the seventeenth century and was also used to dye Buddhist monks' robes. |
 | Cosmic Latte                     | The calculated average color of the universe, based on light from more than 200,000 galaxies. |
 | Amber                            | |
 | Saffron                          | |
 | Finally Healing                  | |
+| Celadon                          | A pale gray-green associated with prized East Asian ceramic glazes, including wares historically reserved for royal courts. |
+| Feldgrau                         | German for "field gray," this green-gray became the official uniform color of the German Army during the First World War. |
 | Cosmic Spectrum Green            | The original green result from the Cosmic Spectrum project, later traced to a calculation error and corrected to Cosmic Latte. |
 | Phthalo Green                    | A brilliant synthetic pigment introduced in 1938 as a safer, more permanent alternative to older emerald greens. More recently, it became an internet favorite, jokingly described as "men's favorite color." |
 | Viridian                         | |
@@ -26,6 +29,7 @@ Selected for their unusual histories, specialized uses, or simply because they a
 | Marrs Green                      | Named the world's favorite color in a 2017 international survey that received 30,000 submissions from more than 100 countries. Submitted by Annie Marrs, it was inspired by the River Tay in Scotland. |
 | Cerulean                         | |
 | Cerulean Green                   | |
+| Glaucous                         | A biological color term for the powdery or waxy blue-gray coating seen on grapes, plums, succulents, and some animals. |
 | YInMn Blue                       | A digital approximation of the pigment's visible color. The physical pigment was accidentally discovered at Oregon State University in 2009; its durability and near-infrared reflectance cannot be represented by a screen color. |
 | Klein Blue                       | An intense ultramarine developed by artist Yves Klein and paint supplier Édouard Adam. Klein registered its binder process in 1960, not the color itself. |
 | Cerulean Blue                    | |
