@@ -1,4 +1,4 @@
-**A Curated Collection of 39 Distinctive Colors**
+**A Curated Collection of 42 Distinctive Colors**
 
 Selected for their unusual histories, specialized uses, or simply because they are interesting.
 
@@ -23,8 +23,10 @@ Selected for their unusual histories, specialized uses, or simply because they a
 | Phthalo Green                    | A brilliant synthetic pigment introduced in 1938 as a safer, more permanent alternative to older emerald greens. More recently, it became an internet favorite, jokingly described as "men's favorite color." |
 | Viridian                         | |
 | Olo                              | Named for the 0-1-0 activation of the eye's cone cells. The experimental color lies outside normal human vision; this is a screen-displayable approximation. |
+| Marrs Green                      | Named the world's favorite color in a 2017 international survey that received 30,000 submissions from more than 100 countries. Submitted by Annie Marrs, it was inspired by the River Tay in Scotland. |
 | Cerulean                         | |
 | Cerulean Green                   | |
+| YInMn Blue                       | A digital approximation of the pigment's visible color. The physical pigment was accidentally discovered at Oregon State University in 2009; its durability and near-infrared reflectance cannot be represented by a screen color. |
 | Klein Blue                       | An intense ultramarine developed by artist Yves Klein and paint supplier Édouard Adam. Klein registered its binder process in 1960, not the color itself. |
 | Cerulean Blue                    | |
 | Phthalo Blue                     | An intense synthetic pigment introduced in the 1930s as a more reliable alternative to Prussian blue. |
@@ -38,6 +40,7 @@ Selected for their unusual histories, specialized uses, or simply because they a
 | Heliotrope                       | |
 | Deeply Uncomfortable             | |
 | Cerise                           | |
+| Mountbatten Pink                 | A representative version of a color used experimentally as Second World War naval camouflage around dawn and dusk. Its mixtures were not standardized, and its effectiveness was anecdotal and disputed. |
 | Aubergine                        | |
 | Baker-Miller Pink                | Named after two officers at a Seattle naval correctional facility where the color was tested for a calming effect; later research produced conflicting results. |
 | Crimson                          | |
