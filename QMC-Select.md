@@ -8,10 +8,10 @@ Selected for their unusual histories, specialized uses, or simply because they a
 
 | Color Name                       | Notes |
 | -------------------------------- | ----- |
-| International Orange Engineering | A redder variant traditionally used by military contractors and in engineering; associated with Federal Standard 595 color 12197. |
+| International Orange Engineering | A high-visibility red-orange used in engineering to set objects apart from their surroundings; associated with Federal Standard 595 color 12197. |
 | Scarlet                          | |
 | Vermilion                        | |
-| International Orange Aerospace   | A high-visibility orange used on NASA pressure suits and the Bell X-1 aircraft. |
+| International Orange Aerospace   | The aerospace version of International Orange, used for high visibility on NASA pressure suits and the Bell X-1 aircraft. |
 | Persimmon                        | |
 | Persian Orange                   | |
 | Buff                             | |
