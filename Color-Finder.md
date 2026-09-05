@@ -2,33 +2,34 @@
 
 Color Finder searches the complete QMC color library without requiring you to know which collection contains a color. It stays open while you try different results, making it easy to compare related colors.
 
+![Blender QMC](https://github.com/don1138/blender-qmc/blob/main/imx/blender-qmc.png)
+
 ---
 
-# Opening Color Finder
+## Opening Color Finder
 
-In the 3D Viewport sidebar, open **Quick Tools > Quick Material Colors > Color Finder**.
+- In the 3D Viewport sidebar, open `Quick Tools > Quick Material Colors > Color Finder`.
+  - Color Finder initially waits for a search or filter.
+- Enter a search term, choose a hue, or select one or more collections to display results.
 
-Color Finder initially waits for a search or filter. Enter a search term, choose a hue, or select one or more collections to display results.
-
-# Searching
+## Searching
 
 Search by:
 
 - Color name
 - Catalog code included in a color name
 - Collection name
+  - Multiple search terms work together. For example, `RAL blue` finds colors containing both terms rather than every RAL color and every blue color.
+- Use the **X** button to clear the text search.
 
-Multiple search terms work together. For example, `RAL blue` finds colors containing both terms rather than every RAL color and every blue color.
+## Filtering by Hue
 
-Use the **X** button to clear the text search.
-
-# Filtering by Hue
-
-Choose **Neutral**, **Red**, **Yellow**, **Green**, **Cyan**, **Blue**, or **Magenta** to limit results to that hue family. Choose **All** to remove the hue filter.
+- Choose **Neutral**, **Red**, **Yellow**, **Green**, **Cyan**, **Blue**, or **Magenta** to limit results to that hue family.
+- Choose **All** to remove the hue filter.
 
 The **Neutral** filter includes whites, grays, blacks, and other colors with very little saturation.
 
-# Filtering by Collection
+## Filtering by Collection
 
 Expand **Filter by Collection** to include or exclude individual collections.
 
@@ -37,7 +38,7 @@ Expand **Filter by Collection** to include or exclude individual collections.
 
 Collection and hue filters can be combined with a text search.
 
-# Sorting Results
+## Sorting Results
 
 - **Relevance** ranks the closest text matches first and activates automatically when you begin searching.
 - **Alphabetical** sorts by color name.
@@ -45,17 +46,19 @@ Collection and hue filters can be combined with a text search.
 
 Use the arrow beside the sorting menu to reverse Alphabetical or Collection order. Relevance order cannot be reversed.
 
-# Applying a Color
+## Applying a Color
 
-Each result displays the color name and its collection. Hover over a result to see its collection, HEX value, and HSV values.
+- Each result displays the color name and its collection.
+- Hover over a result to see its collection, HEX value, and HSV values.
+- Click a result to apply it.
 
-Click a result to apply it. Color Finder uses the current **Selected Nodes Only**, **Rename Material**, **Set Viewport Color**, and **Set World Background** settings from the main Quick Material Colors panel.
+Color Finder uses the current **Selected Nodes Only**, **Rename Material**, **Set Viewport Color**, and **Set World Background** settings from the main Quick Material Colors panel.
 
 The first 50 matches are displayed. Click **Show More** to add the next 50 results.
 
 ---
 
-# Notes
+## Notes
 
 - Added in version 1.16.0
 - Requires Blender 4.5 or later
