@@ -1,4 +1,4 @@
-**Find Any Color Across Every Collection**
+## Find Any Color Across Every Collection
 
 Color Finder searches the complete QMC color library without requiring you to know which collection contains a color. It stays open while you try different results, making it easy to compare related colors.
 
