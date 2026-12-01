@@ -1,4 +1,4 @@
-**A Collection of 54 Colors Calculated for Use in Print and Digital Design**
+**A Collection of 55 Colors Calculated for Use in Print and Digital Design**
 
 ---
 
@@ -40,6 +40,7 @@
 - **Peach Fuzz**
 - **Mocha Mousse**
 - **Cloud Dancer**
+- **Aqua Splash**
 
 ## SS2022 London
 - **Cascade**
