@@ -2,11 +2,11 @@
 
 This curated collection documents annual Color of the Year selections and changing design trends. It includes the principal 2027 selections below and a ten-year Behr retrospective.
 
-![2027 and Behr paint swatches](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-paint-coty.jpg)
-
 ## 2027 (11)
 
 The 2027 palette is alphabetical by manufacturer. The HEX column gives the digital swatch used in QMC. Rose Earth uses the supplied QMC approximation. Graham & Brown confirms the color selection in its announcement.
+
+![2027 paint swatches](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-paint-coty-2027.jpg)
 
 | Color | Paint code | QMC HEX | Announcement |
 | --- | --- | --- | --- |
@@ -25,6 +25,8 @@ The 2027 palette is alphabetical by manufacturer. The HEX column gives the digit
 ## Behr (10)
 
 Behr selections run from 2027 through 2018. Each digital value and paint code matches the linked Behr swatch.
+
+![Behr paint swatches](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-paint-coty-behr.jpg)
 
 | Color | Paint code | QMC HEX | Reference |
 | --- | --- | --- | --- |

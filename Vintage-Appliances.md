@@ -1,16 +1,17 @@
 **39 Vintage Appliance Colors**
 
-A hue-sorted period palette for mid-century and late-20th-century household appliances and consumer products. The collection includes six QMC General Electric colors, 25 digital manufacturer references, and eight representative 1970s approximations.
+A period palette for mid-century and late-20th-century household appliances and consumer products. The colors follow a hue progression, with related shades grouped for comparison. The collection includes six QMC General Electric colors, 25 digital manufacturer references, and eight representative 1970s approximations.
 
 ![Vintage Appliances swatches](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-vintage-appliances.jpg)
 
 | Color | QMC HEX | Source | Reference code |
 | --- | --- | --- | --- |
-| Dark Coppertone B | `#462B29` | General Electric (retained) | — |
+| Matadore Red | `#B01124` | Frigidaire | 71631 |
 | Tomato Red | `#C72C1D` | 1970s Home Appliance Colors (period approximation) | — |
 | Terra Cotta | `#C44C39` | General Electric | 60954 |
-| Coppertone A | `#995B51` | General Electric (retained) | — |
-| Dark Coppertone A | `#683F36` | General Electric (retained) | — |
+| Coppertone | `#995B51` | General Electric (retained) | — |
+| Coppertone Medium | `#683F36` | General Electric (retained) | — |
+| Coppertone Dark | `#462B29` | General Electric (retained) | — |
 | Poppy | `#8C2106` | Frigidaire | 60656 |
 | Aztec Copper | `#C47152` | Frigidaire | 21872 |
 | Doeskin Dark | `#A0908A` | Coldspot Kenmore | 22928 |
@@ -25,11 +26,11 @@ A hue-sorted period palette for mid-century and late-20th-century household appl
 | Sheffield Gray | `#B3AC9E` | Frigidaire | 31454 |
 | Mustard Yellow | `#D4AF37` | 1970s Home Appliance Colors (period approximation) | — |
 | Primrose Yellow | `#E3D281` | Admiral | 72948 |
-| Avocado Dark | `#615B37` | General Electric (retained) | — |
-| Avocado Light | `#99915D` | General Electric (retained) | — |
 | Tawny Gold | `#DDD556` | Coldspot Kenmore | 81737 |
 | Citron Yellow | `#ECECA4` | Admiral | 81612 |
 | Canary Yellow | `#F3F390` | General Electric | 80857 |
+| Avocado | `#99915D` | General Electric (retained) | — |
+| Avocado Dark | `#615B37` | General Electric (retained) | — |
 | Avocado Green | `#8A9C3A` | 1970s Home Appliance Colors (period approximation) | — |
 | Light Tahitian Green | `#889881` | Frigidaire | 43765 |
 | Green | `#BDD5BF` | Frigidaire | 72425 |
@@ -43,7 +44,6 @@ A hue-sorted period palette for mid-century and late-20th-century household appl
 | Slate Blue Dark | `#3B5588` | Coldspot Kenmore | 13501 |
 | Charcoal | `#384051` | Frigidaire | 33010 |
 | Lilac | `#C2A4AB` | Coldspot Kenmore | 27186A |
-| Matadore Red | `#B01124` | Frigidaire | 71631 |
 | Mayfair Pink | `#E4B0B3` | Frigidaire | 70747 |
 
 ## Sources
@@ -54,7 +54,7 @@ The eight representative colors use the 1970s Home Appliance Colors reference as
 
 ## General Electric in earlier QMC versions
 
-The six retained entries keep their original color values. QMC now spells **Avocado Light** and **Avocado Dark** with an “o.” Existing Blender materials store the applied color and keep it when the add-on is upgraded.
+The six retained entries keep their original color values. The original **Coppertone A**, **Dark Coppertone A**, **Dark Coppertone B**, and **Avacado Light** now appear as **Coppertone**, **Coppertone Medium**, **Coppertone Dark**, and **Avocado**. QMC also corrected the spelling of **Avocado Dark**. Existing Blender materials store the applied color and keep it when the add-on is upgraded.
 
 | Retired color | Original HEX |
 | --- | --- |
