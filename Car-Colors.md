@@ -6,15 +6,17 @@ Car Colors brings together the former Exotic Car Colors collection, a vintage BM
 
 # Swatches
 
-Swatch reference for Audi, Ferrari, Lamborghini, McLaren, and Porsche. [Exotic Car Colors](https://exoticcarcolors.com/)
-
 ## Audi (1 color)
+
+![Audi swatches](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-car-audi.jpg)
 
 - Nardo Grey
 
 ## BMW (4 colors)
 
 The swatches are digital approximations based on vintage BMW reference imagery.
+
+![BMW swatches](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-car-bmw.jpg)
 
 | Color | QMC HEX | Reference |
 | --- | --- | --- |
@@ -24,6 +26,8 @@ The swatches are digital approximations based on vintage BMW reference imagery.
 | Mintgrün | `#72B637` | BMW 5 Series, 1975 |
 
 ## Ferrari (25 colors)
+
+![Ferrari swatches](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-car-ferrari.jpg)
 
 - Argento Nurburgring
 - Bianco Avorio
@@ -53,9 +57,27 @@ The swatches are digital approximations based on vintage BMW reference imagery.
 
 ## Ford 1958 (13 colors)
 
-The full 1958 palette, swatches, and original reference scan are on the [Ford 1958 page](Ford-1958).
+![Ford 1958 swatches](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-f58.jpg)
+
+| Color Number | Color Name |
+| --- | --- |
+| A | Raven Black |
+| C | Desert Beige |
+| D | Palomino Tan |
+| E | Colonial White |
+| F | Silvertone Green |
+| G | Sun Gold |
+| H | Gunmetal Gray |
+| J | Bali Bronze |
+| L | Azure Blue |
+| M | Gulfstream Blue |
+| N | Seaspray Green |
+| R | Torch Red |
+| T | Silvertone Blue |
 
 ## Lamborghini (63 colors)
+
+![Lamborghini swatches](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-car-lamborghini.jpg)
 
 - Arancia Atlas
 - Arancio Argos
@@ -123,6 +145,8 @@ The full 1958 palette, swatches, and original reference scan are on the [Ford 19
 
 ## McLaren (19 colors)
 
+![McLaren swatches](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-car-mclaren.jpg)
+
 - Argon
 - Aurora Blue
 - Cobalt Violet
@@ -144,6 +168,8 @@ The full 1958 palette, swatches, and original reference scan are on the [Ford 19
 - Volcano Red
 
 ## Porsche (34 colors)
+
+![Porsche swatches](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-car-porsche.jpg)
 
 - Acid Green
 - Agate Grey Metallic
@@ -184,5 +210,8 @@ The full 1958 palette, swatches, and original reference scan are on the [Ford 19
 
 # Notes
 
-- Sourced from [exoticcarcolors.com](https://exoticcarcolors.com/).
-- Added in version 1.4.0
+- The Audi, Ferrari, Lamborghini, McLaren, and Porsche colors were sourced from [exoticcarcolors.com](https://exoticcarcolors.com/).
+- The original Exotic Car Colors collection was added in version 1.4.0.
+- The Ford 1958 colors were sourced from a scan of vintage promotional material found online.
+
+![Ford 1958 promotional source scan](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/source-f58.jpg)
