@@ -36,6 +36,8 @@ Expand **Filter by Collection** to include or exclude individual collections.
 - **All** selects every collection.
 - **Clear** deselects every collection so you can choose only the collections you want.
 
+Search for `Ford 1958` to find the palette under Car Colors, or enter a Behr paint code such as `T27-01`.
+
 Collection and hue filters can be combined with a text search.
 
 ## Sorting Results
@@ -49,7 +51,7 @@ Use the arrow beside the sorting menu to reverse Alphabetical or Collection orde
 ## Applying a Color
 
 - Each result displays the color name and its collection.
-- Hover over a result to see its collection, HEX value, and HSV values.
+- Hover over a result to see its collection, HEX value, and HSV values. Where available, the tooltip also shows the subcollection and paint code.
 - Click a result to apply it.
 
 Color Finder uses the current **Selected Nodes Only**, **Rename Material**, **Set Viewport Color**, and **Set World Background** settings from the main Quick Material Colors panel.

@@ -1,4 +1,6 @@
-**A Collection of 11 Colors Calculated for Best Use on Home Appliances**
+This page documents the original palette. In QMC 1.20.0, [Vintage Appliances](Vintage-Appliances) replaces General Electric.
+
+**A Collection of 10 Colors Calculated for Best Use on Home Appliances**
 
 ---
 
