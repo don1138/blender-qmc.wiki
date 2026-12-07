@@ -46,13 +46,13 @@ A period palette for mid-century and late-20th-century household appliances and 
 | Lilac | `#C2A4AB` | Coldspot Kenmore | 27186A |
 | Mayfair Pink | `#E4B0B3` | Frigidaire | 70747 |
 
-## Sources
+## Notes
 
 The 25 manufacturer-reference entries come from digital appliance paint records for Admiral, Frigidaire, General Electric, and Coldspot Kenmore. [PaintRef](https://paintref.com/)
 
 The eight representative colors use the 1970s Home Appliance Colors reference as their starting point.
 
-## General Electric in earlier QMC versions
+### General Electric in earlier QMC versions
 
 The six retained entries keep their original color values. The original **Coppertone A**, **Dark Coppertone A**, **Dark Coppertone B**, and **Avacado Light** now appear as **Coppertone**, **Coppertone Medium**, **Coppertone Dark**, and **Avocado**. QMC also corrected the spelling of **Avocado Dark**. Existing Blender materials store the applied color and keep it when the add-on is upgraded.
 
