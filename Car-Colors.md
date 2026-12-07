@@ -211,7 +211,6 @@ The swatches are digital approximations based on vintage BMW reference imagery.
 # Notes
 
 - The Audi, Ferrari, Lamborghini, McLaren, and Porsche colors were sourced from [exoticcarcolors.com](https://exoticcarcolors.com/).
-- The original Exotic Car Colors collection was added in version 1.4.0.
 - The Ford 1958 colors were sourced from a scan of vintage promotional material found online.
 
 ![Ford 1958 promotional source scan](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/source-f58.jpg)
@@ -219,3 +218,6 @@ The swatches are digital approximations based on vintage BMW reference imagery.
 - The BMW colors were sourced from vintage promotional images found online.
 
 ![BMW promotional image](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/source-bmw.jpg)
+
+- The original Exotic Car Colors collection was added in version 1.4.0.
+- Expanded Car Colors collection was added in version 1.20.0.
