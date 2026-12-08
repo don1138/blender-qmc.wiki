@@ -1,10 +1,14 @@
 **183 Segmentation Colors**
 
+---
+
 COCO (Common Objects in Context) is a dataset used in computer vision research. COCO-Stuff extends it with labels for surfaces, materials, and other elements of a scene. Semantic segmentation assigns a class to each pixel in an image, using colors to identify categories rather than represent their natural appearance.
 
 In Blender, the palette can be used to create color-coded scenes, visualize object and surface classifications, and prepare semantic segmentation maps for computer vision and image generation workflows.
 
 The collection contains 91 Things, 91 Stuff, and one Undefined color (class 0, `#000000`). The swatches and tables follow the order used in QMC.
+
+# Swatches
 
 ## Things (91)
 
@@ -206,7 +210,7 @@ Stuff includes surfaces, materials, and environmental elements, such as roads, w
 | 180 | Window Blind | `#0060C0` |
 | 181 | Window Other | `#8060C0` |
 
-## Notes
+# Notes
 
 - QMC includes all 91 Things class IDs, including 11 classes for which COCO does not provide segmentation annotations.
 - Segmentation color mappings vary by implementation. The QMC colors for Clouds, Grass, Sea, Sky Other, and Tree match RGB values in the Runway Model SDK segmentation example. Verify both class IDs and color values before using the palette with a specific model or dataset.
