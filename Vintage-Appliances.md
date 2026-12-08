@@ -1,6 +1,10 @@
 **39 Vintage Appliance Colors**
 
+---
+
 A period palette for mid-century and late-20th-century household appliances and consumer products. The colors follow a hue progression, with related shades grouped for comparison. The collection includes six QMC General Electric colors, 25 digital manufacturer references, and eight representative 1970s approximations.
+
+# Swatches
 
 ![Vintage Appliances swatches](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-vintage-appliances.jpg)
 
