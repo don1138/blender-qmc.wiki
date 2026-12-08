@@ -34,7 +34,7 @@ QMC contains 2,116 colors across 17 collections. QMC Plus contains 2,130 colors 
 
 - [AMS Standard 595A](AMS-595A)
 - [British Standard](British-Standard-Colour)
-- COCO Segmentation
+- [COCO Segmentation](COCO-Segmentation)
 - [RAL Classic](RAL-Classic)
 
 ### Automotive and Appliance Colors
