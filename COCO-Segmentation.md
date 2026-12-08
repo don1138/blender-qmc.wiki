@@ -214,7 +214,7 @@ Stuff includes surfaces, materials, and environmental elements, such as roads, w
 
 - QMC includes all 91 Things class IDs, including 11 classes for which COCO does not provide segmentation annotations.
 - Segmentation color mappings vary by implementation. The QMC colors for Clouds, Grass, Sea, Sky Other, and Tree match RGB values in the Runway Model SDK segmentation example. Verify both class IDs and color values before using the palette with a specific model or dataset.
-- For machine-readable segmentation maps, use an unlit render, preserve exact class values, and save in a lossless format such as PNG. The JPG swatch sheets are visual references.
+- For machine-readable segmentation maps, use an unlit render, preserve exact class values, and save in a lossless format such as PNG. The swatch sheets are visual references.
 
 ## References
 
