@@ -6,7 +6,7 @@
 
 ---
 
-## Color Finder
+## Search Colors
 
 Search the included colors by name, catalog code, collection, or hue without browsing every palette individually.
 
