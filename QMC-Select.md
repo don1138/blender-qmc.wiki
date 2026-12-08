@@ -1,10 +1,12 @@
 **A Curated Collection of 66 Distinctive Colors**
 
-Selected for their unusual histories, specialized uses, or simply because they are interesting.
-
 ---
 
+Selected for their unusual histories, specialized uses, or simply because they are interesting.
+
 The palettes follow hue order. Neutrals runs from the lightest swatch to the darkest. Pigment and dye swatches are digital approximations.
+
+# Swatches
 
 ## General (15)
 
