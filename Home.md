@@ -20,12 +20,9 @@ Search by color name, catalog code, paint code, collection, or subcollection. Fi
 
 QMC contains 2,116 colors across 17 collections. QMC Plus contains 2,130 colors across 18 collections, including the exclusive Don1138 Select collection.
 
-### Color Standards and Systems
+### Curated Collections
 
-- [AMS Standard 595A](AMS-595A)
-- [British Standard](British-Standard-Colour)
-- COCO Segmentation
-- [RAL Classic](RAL-Classic)
+- [QMC Select](QMC-Select)
 
 ### Annual Color Selections and Forecasts
 
@@ -33,14 +30,17 @@ QMC contains 2,116 colors across 17 collections. QMC Plus contains 2,130 colors 
 - [WGSN & Coloro Color Trends](WGSN-%26-Coloro-Color-Trends)
 - [Paint Colors of the Year](Paint-Colors-of-the-Year)
 
+### Color Standards and Systems
+
+- [AMS Standard 595A](AMS-595A)
+- [British Standard](British-Standard-Colour)
+- COCO Segmentation
+- [RAL Classic](RAL-Classic)
+
 ### Automotive and Appliance Colors
 
 - [Car Colors](Car-Colors)
 - [Vintage Appliances](Vintage-Appliances)
-
-### Curated Collections
-
-- [QMC Select](QMC-Select)
 
 ### Architecture, Interiors, and Period Colors
 
