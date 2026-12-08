@@ -10,7 +10,7 @@ The collection contains 91 Things, 91 Stuff, and one Undefined color (class 0, `
 
 Things are identifiable objects, including people, animals, vehicles, furniture, and everyday items.
 
-![COCO Things swatches](https://github.com/don1138/blender-qmc/blob/main/imx/blender-qmc-coco-things.png)
+![COCO Things swatches](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-coco-things.png)
 
 | Class ID | Color | QMC HEX |
 | --- | --- | --- |
@@ -110,7 +110,7 @@ Things are identifiable objects, including people, animals, vehicles, furniture,
 
 Stuff includes surfaces, materials, and environmental elements, such as roads, walls, floors, vegetation, sky, and water.
 
-![COCO Stuff swatches](https://github.com/don1138/blender-qmc/blob/main/imx/blender-qmc-coco-stuff.png)
+![COCO Stuff swatches](https://github.com/don1138/blender-qmc/blob/main/imx/wiki/blender-qmc-coco-stuff.png)
 
 | Class ID | Color | QMC HEX |
 | --- | --- | --- |
